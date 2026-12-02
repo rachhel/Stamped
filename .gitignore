@@ -1,0 +1,10 @@
+# Review text is Vogue's copyrighted writing: keep the data out of the public repo.
+data/*.csv
+data/shows.json
+data/photos.json
+data/photos.before_fill.json
+data/photos_unfilled.json
+__pycache__/
+.DS_Store
+.env
+.venv/

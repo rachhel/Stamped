@@ -1,0 +1,2397 @@
+{
+ "features": [
+  "romance",
+  "craft",
+  "tailoring",
+  "real-life dressing",
+  "heritage",
+  "experimentation"
+ ],
+ "feature_note": "each theme's share of the season's theme mentions (relative mix), standardised",
+ "first_version": {
+  "best_k": 2,
+  "silhouette": 0.368,
+  "year_eta_squared": 0.457,
+  "cluster_mean_years": [
+   2009.5,
+   2018.9
+  ],
+  "corr_total_mentions_year": 0.72
+ },
+ "n_seasons": 78,
+ "k": 3,
+ "k_search": [
+  {
+   "k": 3,
+   "silhouette": 0.222,
+   "inertia": 304.4
+  },
+  {
+   "k": 4,
+   "silhouette": 0.198,
+   "inertia": 261.1
+  },
+  {
+   "k": 5,
+   "silhouette": 0.222,
+   "inertia": 230.7
+  },
+  {
+   "k": 6,
+   "silhouette": 0.204,
+   "inertia": 212.3
+  },
+  {
+   "k": 7,
+   "silhouette": 0.189,
+   "inertia": 194.5
+  },
+  {
+   "k": 8,
+   "silhouette": 0.206,
+   "inertia": 176.1
+  }
+ ],
+ "stability_mean_ari": 0.722,
+ "year_eta_squared": 0.399,
+ "pca_explained": [
+  0.289,
+  0.251
+ ],
+ "median_nearest_distance": 1.02,
+ "clusters": {
+  "0": {
+   "id": 0,
+   "name": "Everyday Dressing + Romantic seasons",
+   "high_themes": [
+    "real-life dressing",
+    "romance"
+   ],
+   "low_theme": "tailoring",
+   "size": 20,
+   "mean_year": 2011.8,
+   "year_range": [
+    2000,
+    2025
+   ],
+   "centroid_mix_pct": {
+    "romance": 13.5,
+    "craft": 25.1,
+    "tailoring": 23.6,
+    "real-life dressing": 20.7,
+    "heritage": 9.4,
+    "experimentation": 7.7
+   }
+  },
+  "1": {
+   "id": 1,
+   "name": "Sharp Tailoring + Unique Craft seasons",
+   "high_themes": [
+    "tailoring",
+    "craft"
+   ],
+   "low_theme": "heritage",
+   "size": 21,
+   "mean_year": 2008.1,
+   "year_range": [
+    2001,
+    2015
+   ],
+   "centroid_mix_pct": {
+    "romance": 12.0,
+    "craft": 24.1,
+    "tailoring": 33.8,
+    "real-life dressing": 16.4,
+    "heritage": 7.1,
+    "experimentation": 6.7
+   }
+  },
+  "2": {
+   "id": 2,
+   "name": "House Heritage + Experimental seasons",
+   "high_themes": [
+    "heritage",
+    "experimentation"
+   ],
+   "low_theme": "craft",
+   "size": 37,
+   "mean_year": 2018.3,
+   "year_range": [
+    2011,
+    2025
+   ],
+   "centroid_mix_pct": {
+    "romance": 11.3,
+    "craft": 21.5,
+    "tailoring": 28.0,
+    "real-life dressing": 17.4,
+    "heritage": 11.8,
+    "experimentation": 9.9
+   }
+  }
+ },
+ "seasons": {
+  "spring-2000": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "spring-2004",
+     "distance": 2.86
+    },
+    {
+     "key": "fall-2000",
+     "distance": 3.29
+    },
+    {
+     "key": "fall-2009",
+     "distance": 3.87
+    },
+    {
+     "key": "spring-2015",
+     "distance": 3.9
+    },
+    {
+     "key": "resort-2016",
+     "distance": 3.99
+    }
+   ],
+   "map_xy": [
+    -1.392,
+    -3.05
+   ]
+  },
+  "fall-2000": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2010",
+     "distance": 2.54
+    },
+    {
+     "key": "spring-2000",
+     "distance": 3.29
+    },
+    {
+     "key": "fall-2009",
+     "distance": 3.73
+    },
+    {
+     "key": "fall-2010",
+     "distance": 3.84
+    },
+    {
+     "key": "fall-2017",
+     "distance": 3.98
+    }
+   ],
+   "map_xy": [
+    -1.482,
+    -0.599
+   ]
+  },
+  "spring-2001": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "spring-2009",
+     "distance": 2.02
+    },
+    {
+     "key": "pre-fall-2015",
+     "distance": 2.03
+    },
+    {
+     "key": "resort-2009",
+     "distance": 2.19
+    },
+    {
+     "key": "spring-2006",
+     "distance": 2.2
+    },
+    {
+     "key": "fall-2007",
+     "distance": 2.39
+    }
+   ],
+   "map_xy": [
+    -2.592,
+    0.628
+   ]
+  },
+  "fall-2001": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "fall-2015",
+     "distance": 2.12
+    },
+    {
+     "key": "fall-2008",
+     "distance": 2.19
+    },
+    {
+     "key": "fall-2010",
+     "distance": 2.32
+    },
+    {
+     "key": "pre-fall-2015",
+     "distance": 2.32
+    },
+    {
+     "key": "fall-2007",
+     "distance": 2.35
+    }
+   ],
+   "map_xy": [
+    -1.022,
+    1.52
+   ]
+  },
+  "spring-2002": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "spring-2005",
+     "distance": 2.62
+    },
+    {
+     "key": "fall-2005",
+     "distance": 2.76
+    },
+    {
+     "key": "spring-2001",
+     "distance": 2.87
+    },
+    {
+     "key": "fall-2003",
+     "distance": 3.29
+    },
+    {
+     "key": "spring-2010",
+     "distance": 3.31
+    }
+   ],
+   "map_xy": [
+    -3.395,
+    -1.019
+   ]
+  },
+  "fall-2002": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2014",
+     "distance": 0.87
+    },
+    {
+     "key": "resort-2024",
+     "distance": 1.01
+    },
+    {
+     "key": "spring-2014",
+     "distance": 1.1
+    },
+    {
+     "key": "spring-2017",
+     "distance": 1.11
+    },
+    {
+     "key": "spring-2016",
+     "distance": 1.23
+    }
+   ],
+   "map_xy": [
+    0.053,
+    -0.919
+   ]
+  },
+  "spring-2003": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "spring-2004",
+     "distance": 1.65
+    },
+    {
+     "key": "spring-2010",
+     "distance": 1.95
+    },
+    {
+     "key": "resort-2016",
+     "distance": 2.16
+    },
+    {
+     "key": "resort-2017",
+     "distance": 2.32
+    },
+    {
+     "key": "pre-fall-2024",
+     "distance": 2.5
+    }
+   ],
+   "map_xy": [
+    -0.412,
+    -1.966
+   ]
+  },
+  "fall-2003": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2014",
+     "distance": 2.07
+    },
+    {
+     "key": "fall-2004",
+     "distance": 2.27
+    },
+    {
+     "key": "resort-2016",
+     "distance": 2.32
+    },
+    {
+     "key": "resort-2017",
+     "distance": 2.58
+    },
+    {
+     "key": "fall-2002",
+     "distance": 2.75
+    }
+   ],
+   "map_xy": [
+    -1.365,
+    -2.753
+   ]
+  },
+  "spring-2004": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "spring-2003",
+     "distance": 1.65
+    },
+    {
+     "key": "spring-2010",
+     "distance": 2.26
+    },
+    {
+     "key": "fall-2010",
+     "distance": 2.36
+    },
+    {
+     "key": "resort-2016",
+     "distance": 2.42
+    },
+    {
+     "key": "fall-2009",
+     "distance": 2.46
+    }
+   ],
+   "map_xy": [
+    -1.182,
+    -2.059
+   ]
+  },
+  "fall-2004": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2016",
+     "distance": 1.87
+    },
+    {
+     "key": "resort-2017",
+     "distance": 2.15
+    },
+    {
+     "key": "fall-2003",
+     "distance": 2.27
+    },
+    {
+     "key": "spring-2010",
+     "distance": 2.56
+    },
+    {
+     "key": "resort-2014",
+     "distance": 2.8
+    }
+   ],
+   "map_xy": [
+    -1.918,
+    -2.713
+   ]
+  },
+  "spring-2005": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "fall-2005",
+     "distance": 1.38
+    },
+    {
+     "key": "spring-2007",
+     "distance": 2.52
+    },
+    {
+     "key": "spring-2008",
+     "distance": 2.61
+    },
+    {
+     "key": "spring-2002",
+     "distance": 2.62
+    },
+    {
+     "key": "resort-2009",
+     "distance": 2.75
+    }
+   ],
+   "map_xy": [
+    -2.672,
+    -0.189
+   ]
+  },
+  "fall-2005": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "spring-2005",
+     "distance": 1.38
+    },
+    {
+     "key": "resort-2009",
+     "distance": 1.98
+    },
+    {
+     "key": "spring-2008",
+     "distance": 2.02
+    },
+    {
+     "key": "fall-2007",
+     "distance": 2.13
+    },
+    {
+     "key": "spring-2007",
+     "distance": 2.2
+    }
+   ],
+   "map_xy": [
+    -2.053,
+    0.532
+   ]
+  },
+  "spring-2006": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "pre-fall-2012",
+     "distance": 1.2
+    },
+    {
+     "key": "fall-2006",
+     "distance": 1.47
+    },
+    {
+     "key": "fall-2013",
+     "distance": 1.7
+    },
+    {
+     "key": "fall-2007",
+     "distance": 1.91
+    },
+    {
+     "key": "pre-fall-2014",
+     "distance": 1.98
+    }
+   ],
+   "map_xy": [
+    -1.482,
+    2.438
+   ]
+  },
+  "fall-2006": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "spring-2008",
+     "distance": 1.08
+    },
+    {
+     "key": "fall-2007",
+     "distance": 1.45
+    },
+    {
+     "key": "spring-2006",
+     "distance": 1.47
+    },
+    {
+     "key": "pre-fall-2012",
+     "distance": 1.63
+    },
+    {
+     "key": "fall-2008",
+     "distance": 2.05
+    }
+   ],
+   "map_xy": [
+    -1.521,
+    2.24
+   ]
+  },
+  "spring-2007": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "fall-2007",
+     "distance": 1.01
+    },
+    {
+     "key": "fall-2010",
+     "distance": 1.64
+    },
+    {
+     "key": "spring-2008",
+     "distance": 1.69
+    },
+    {
+     "key": "spring-2015",
+     "distance": 1.81
+    },
+    {
+     "key": "spring-2014",
+     "distance": 1.92
+    }
+   ],
+   "map_xy": [
+    -0.943,
+    0.491
+   ]
+  },
+  "fall-2007": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "spring-2007",
+     "distance": 1.01
+    },
+    {
+     "key": "spring-2008",
+     "distance": 1.32
+    },
+    {
+     "key": "fall-2006",
+     "distance": 1.45
+    },
+    {
+     "key": "fall-2010",
+     "distance": 1.68
+    },
+    {
+     "key": "fall-2013",
+     "distance": 1.7
+    }
+   ],
+   "map_xy": [
+    -1.245,
+    1.162
+   ]
+  },
+  "spring-2008": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "fall-2006",
+     "distance": 1.08
+    },
+    {
+     "key": "fall-2007",
+     "distance": 1.32
+    },
+    {
+     "key": "spring-2007",
+     "distance": 1.69
+    },
+    {
+     "key": "fall-2005",
+     "distance": 2.02
+    },
+    {
+     "key": "fall-2013",
+     "distance": 2.29
+    }
+   ],
+   "map_xy": [
+    -1.223,
+    1.729
+   ]
+  },
+  "fall-2008": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "pre-fall-2012",
+     "distance": 1.44
+    },
+    {
+     "key": "fall-2015",
+     "distance": 1.64
+    },
+    {
+     "key": "fall-2013",
+     "distance": 1.8
+    },
+    {
+     "key": "pre-fall-2014",
+     "distance": 1.89
+    },
+    {
+     "key": "pre-fall-2019",
+     "distance": 2.02
+    }
+   ],
+   "map_xy": [
+    0.011,
+    1.937
+   ]
+  },
+  "spring-2009": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "fall-2013",
+     "distance": 1.25
+    },
+    {
+     "key": "spring-2014",
+     "distance": 1.25
+    },
+    {
+     "key": "fall-2012",
+     "distance": 1.38
+    },
+    {
+     "key": "spring-2011",
+     "distance": 1.48
+    },
+    {
+     "key": "spring-2012",
+     "distance": 1.52
+    }
+   ],
+   "map_xy": [
+    -0.808,
+    0.502
+   ]
+  },
+  "resort-2009": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "pre-fall-2015",
+     "distance": 0.79
+    },
+    {
+     "key": "resort-2019",
+     "distance": 1.52
+    },
+    {
+     "key": "pre-fall-2019",
+     "distance": 1.65
+    },
+    {
+     "key": "fall-2005",
+     "distance": 1.98
+    },
+    {
+     "key": "fall-2013",
+     "distance": 2.02
+    }
+   ],
+   "map_xy": [
+    -1.31,
+    0.288
+   ]
+  },
+  "fall-2009": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "fall-2017",
+     "distance": 0.95
+    },
+    {
+     "key": "spring-2017",
+     "distance": 1.02
+    },
+    {
+     "key": "fall-2010",
+     "distance": 1.21
+    },
+    {
+     "key": "spring-2014",
+     "distance": 1.35
+    },
+    {
+     "key": "spring-2015",
+     "distance": 1.46
+    }
+   ],
+   "map_xy": [
+    -0.472,
+    -0.51
+   ]
+  },
+  "spring-2010": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2016",
+     "distance": 1.46
+    },
+    {
+     "key": "fall-2002",
+     "distance": 1.86
+    },
+    {
+     "key": "resort-2017",
+     "distance": 1.93
+    },
+    {
+     "key": "spring-2003",
+     "distance": 1.95
+    },
+    {
+     "key": "resort-2014",
+     "distance": 1.98
+    }
+   ],
+   "map_xy": [
+    -0.451,
+    -1.806
+   ]
+  },
+  "resort-2010": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "fall-2000",
+     "distance": 2.54
+    },
+    {
+     "key": "spring-2001",
+     "distance": 2.85
+    },
+    {
+     "key": "fall-2010",
+     "distance": 3.0
+    },
+    {
+     "key": "fall-2001",
+     "distance": 3.07
+    },
+    {
+     "key": "resort-2012",
+     "distance": 3.2
+    }
+   ],
+   "map_xy": [
+    -2.402,
+    0.986
+   ]
+  },
+  "fall-2010": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "spring-2015",
+     "distance": 1.14
+    },
+    {
+     "key": "fall-2009",
+     "distance": 1.21
+    },
+    {
+     "key": "fall-2015",
+     "distance": 1.53
+    },
+    {
+     "key": "spring-2017",
+     "distance": 1.63
+    },
+    {
+     "key": "spring-2007",
+     "distance": 1.64
+    }
+   ],
+   "map_xy": [
+    -0.608,
+    0.087
+   ]
+  },
+  "spring-2011": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2014",
+     "distance": 0.9
+    },
+    {
+     "key": "spring-2012",
+     "distance": 1.14
+    },
+    {
+     "key": "fall-2002",
+     "distance": 1.37
+    },
+    {
+     "key": "resort-2014",
+     "distance": 1.4
+    },
+    {
+     "key": "spring-2009",
+     "distance": 1.48
+    }
+   ],
+   "map_xy": [
+    0.199,
+    -0.447
+   ]
+  },
+  "resort-2011": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "resort-2022",
+     "distance": 0.56
+    },
+    {
+     "key": "fall-2017",
+     "distance": 1.15
+    },
+    {
+     "key": "resort-2020",
+     "distance": 1.25
+    },
+    {
+     "key": "fall-2015",
+     "distance": 1.48
+    },
+    {
+     "key": "pre-fall-2023",
+     "distance": 1.49
+    }
+   ],
+   "map_xy": [
+    0.698,
+    -0.157
+   ]
+  },
+  "fall-2011": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2018",
+     "distance": 0.79
+    },
+    {
+     "key": "fall-2019",
+     "distance": 0.8
+    },
+    {
+     "key": "spring-2012",
+     "distance": 0.92
+    },
+    {
+     "key": "fall-2020",
+     "distance": 0.93
+    },
+    {
+     "key": "fall-2012",
+     "distance": 0.98
+    }
+   ],
+   "map_xy": [
+    1.081,
+    1.0
+   ]
+  },
+  "pre-fall-2011": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "fall-2008",
+     "distance": 2.14
+    },
+    {
+     "key": "fall-2006",
+     "distance": 2.31
+    },
+    {
+     "key": "resort-2009",
+     "distance": 2.56
+    },
+    {
+     "key": "pre-fall-2012",
+     "distance": 2.64
+    },
+    {
+     "key": "spring-2008",
+     "distance": 2.72
+    }
+   ],
+   "map_xy": [
+    -0.804,
+    2.299
+   ]
+  },
+  "spring-2012": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2012",
+     "distance": 0.89
+    },
+    {
+     "key": "fall-2011",
+     "distance": 0.92
+    },
+    {
+     "key": "fall-2019",
+     "distance": 1.1
+    },
+    {
+     "key": "spring-2011",
+     "distance": 1.14
+    },
+    {
+     "key": "spring-2024",
+     "distance": 1.24
+    }
+   ],
+   "map_xy": [
+    0.441,
+    0.486
+   ]
+  },
+  "resort-2012": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "pre-fall-2015",
+     "distance": 1.86
+    },
+    {
+     "key": "resort-2013",
+     "distance": 2.27
+    },
+    {
+     "key": "pre-fall-2013",
+     "distance": 2.37
+    },
+    {
+     "key": "spring-2001",
+     "distance": 2.49
+    },
+    {
+     "key": "resort-2009",
+     "distance": 2.59
+    }
+   ],
+   "map_xy": [
+    -2.186,
+    0.947
+   ]
+  },
+  "fall-2012": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2012",
+     "distance": 0.89
+    },
+    {
+     "key": "fall-2011",
+     "distance": 0.98
+    },
+    {
+     "key": "fall-2013",
+     "distance": 0.99
+    },
+    {
+     "key": "fall-2019",
+     "distance": 1.26
+    },
+    {
+     "key": "spring-2009",
+     "distance": 1.38
+    }
+   ],
+   "map_xy": [
+    0.249,
+    1.259
+   ]
+  },
+  "pre-fall-2012": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "spring-2006",
+     "distance": 1.2
+    },
+    {
+     "key": "fall-2008",
+     "distance": 1.44
+    },
+    {
+     "key": "fall-2006",
+     "distance": 1.63
+    },
+    {
+     "key": "pre-fall-2014",
+     "distance": 1.68
+    },
+    {
+     "key": "fall-2013",
+     "distance": 2.05
+    }
+   ],
+   "map_xy": [
+    -0.694,
+    2.887
+   ]
+  },
+  "spring-2013": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2012",
+     "distance": 1.39
+    },
+    {
+     "key": "spring-2012",
+     "distance": 1.44
+    },
+    {
+     "key": "fall-2011",
+     "distance": 1.66
+    },
+    {
+     "key": "spring-2011",
+     "distance": 1.78
+    },
+    {
+     "key": "spring-2009",
+     "distance": 1.98
+    }
+   ],
+   "map_xy": [
+    0.796,
+    0.714
+   ]
+  },
+  "resort-2013": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "pre-fall-2015",
+     "distance": 2.07
+    },
+    {
+     "key": "resort-2012",
+     "distance": 2.27
+    },
+    {
+     "key": "fall-2001",
+     "distance": 2.54
+    },
+    {
+     "key": "resort-2009",
+     "distance": 2.64
+    },
+    {
+     "key": "pre-fall-2013",
+     "distance": 3.12
+    }
+   ],
+   "map_xy": [
+    -2.311,
+    -0.018
+   ]
+  },
+  "fall-2013": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "fall-2012",
+     "distance": 0.99
+    },
+    {
+     "key": "spring-2009",
+     "distance": 1.25
+    },
+    {
+     "key": "spring-2012",
+     "distance": 1.33
+    },
+    {
+     "key": "fall-2019",
+     "distance": 1.34
+    },
+    {
+     "key": "fall-2011",
+     "distance": 1.55
+    }
+   ],
+   "map_xy": [
+    -0.417,
+    1.212
+   ]
+  },
+  "pre-fall-2013": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2015",
+     "distance": 1.47
+    },
+    {
+     "key": "pre-fall-2016",
+     "distance": 1.62
+    },
+    {
+     "key": "resort-2012",
+     "distance": 2.37
+    },
+    {
+     "key": "resort-2025",
+     "distance": 2.47
+    },
+    {
+     "key": "pre-fall-2015",
+     "distance": 2.51
+    }
+   ],
+   "map_xy": [
+    -0.65,
+    -0.557
+   ]
+  },
+  "spring-2014": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2011",
+     "distance": 0.9
+    },
+    {
+     "key": "spring-2017",
+     "distance": 1.1
+    },
+    {
+     "key": "fall-2002",
+     "distance": 1.1
+    },
+    {
+     "key": "spring-2009",
+     "distance": 1.25
+    },
+    {
+     "key": "spring-2012",
+     "distance": 1.33
+    }
+   ],
+   "map_xy": [
+    -0.232,
+    -0.243
+   ]
+  },
+  "resort-2014": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "fall-2002",
+     "distance": 0.87
+    },
+    {
+     "key": "spring-2011",
+     "distance": 1.4
+    },
+    {
+     "key": "resort-2016",
+     "distance": 1.4
+    },
+    {
+     "key": "resort-2017",
+     "distance": 1.47
+    },
+    {
+     "key": "spring-2014",
+     "distance": 1.57
+    }
+   ],
+   "map_xy": [
+    0.028,
+    -1.506
+   ]
+  },
+  "fall-2014": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "pre-fall-2014",
+     "distance": 0.91
+    },
+    {
+     "key": "fall-2020",
+     "distance": 1.13
+    },
+    {
+     "key": "spring-2020",
+     "distance": 1.17
+    },
+    {
+     "key": "fall-2015",
+     "distance": 1.22
+    },
+    {
+     "key": "fall-2019",
+     "distance": 1.31
+    }
+   ],
+   "map_xy": [
+    0.534,
+    1.144
+   ]
+  },
+  "pre-fall-2014": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2014",
+     "distance": 0.91
+    },
+    {
+     "key": "pre-fall-2012",
+     "distance": 1.68
+    },
+    {
+     "key": "fall-2013",
+     "distance": 1.7
+    },
+    {
+     "key": "fall-2020",
+     "distance": 1.71
+    },
+    {
+     "key": "fall-2015",
+     "distance": 1.72
+    }
+   ],
+   "map_xy": [
+    0.163,
+    1.918
+   ]
+  },
+  "spring-2015": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2010",
+     "distance": 1.14
+    },
+    {
+     "key": "spring-2017",
+     "distance": 1.19
+    },
+    {
+     "key": "spring-2025",
+     "distance": 1.29
+    },
+    {
+     "key": "spring-2014",
+     "distance": 1.44
+    },
+    {
+     "key": "fall-2009",
+     "distance": 1.46
+    }
+   ],
+   "map_xy": [
+    0.151,
+    -0.141
+   ]
+  },
+  "resort-2015": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "pre-fall-2013",
+     "distance": 1.47
+    },
+    {
+     "key": "pre-fall-2016",
+     "distance": 1.56
+    },
+    {
+     "key": "resort-2025",
+     "distance": 1.77
+    },
+    {
+     "key": "resort-2022",
+     "distance": 1.83
+    },
+    {
+     "key": "resort-2011",
+     "distance": 2.03
+    }
+   ],
+   "map_xy": [
+    -0.083,
+    -1.175
+   ]
+  },
+  "fall-2015": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2020",
+     "distance": 1.18
+    },
+    {
+     "key": "fall-2014",
+     "distance": 1.22
+    },
+    {
+     "key": "fall-2016",
+     "distance": 1.23
+    },
+    {
+     "key": "fall-2017",
+     "distance": 1.38
+    },
+    {
+     "key": "spring-2017",
+     "distance": 1.43
+    }
+   ],
+   "map_xy": [
+    0.242,
+    0.704
+   ]
+  },
+  "pre-fall-2015": {
+   "cluster": 1,
+   "nearest": [
+    {
+     "key": "resort-2009",
+     "distance": 0.79
+    },
+    {
+     "key": "resort-2012",
+     "distance": 1.86
+    },
+    {
+     "key": "spring-2001",
+     "distance": 2.03
+    },
+    {
+     "key": "pre-fall-2019",
+     "distance": 2.05
+    },
+    {
+     "key": "resort-2013",
+     "distance": 2.07
+    }
+   ],
+   "map_xy": [
+    -1.635,
+    0.25
+   ]
+  },
+  "spring-2016": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "pre-fall-2017",
+     "distance": 0.76
+    },
+    {
+     "key": "spring-2017",
+     "distance": 0.81
+    },
+    {
+     "key": "spring-2019",
+     "distance": 0.82
+    },
+    {
+     "key": "fall-2017",
+     "distance": 0.84
+    },
+    {
+     "key": "spring-2020",
+     "distance": 0.87
+    }
+   ],
+   "map_xy": [
+    0.94,
+    -0.452
+   ]
+  },
+  "resort-2016": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2017",
+     "distance": 0.57
+    },
+    {
+     "key": "resort-2014",
+     "distance": 1.4
+    },
+    {
+     "key": "fall-2002",
+     "distance": 1.42
+    },
+    {
+     "key": "spring-2010",
+     "distance": 1.46
+    },
+    {
+     "key": "resort-2024",
+     "distance": 1.82
+    }
+   ],
+   "map_xy": [
+    -0.327,
+    -2.183
+   ]
+  },
+  "fall-2016": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2024",
+     "distance": 1.0
+    },
+    {
+     "key": "spring-2020",
+     "distance": 1.08
+    },
+    {
+     "key": "fall-2019",
+     "distance": 1.18
+    },
+    {
+     "key": "fall-2022",
+     "distance": 1.2
+    },
+    {
+     "key": "fall-2015",
+     "distance": 1.23
+    }
+   ],
+   "map_xy": [
+    1.006,
+    0.591
+   ]
+  },
+  "pre-fall-2016": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2023",
+     "distance": 1.52
+    },
+    {
+     "key": "resort-2015",
+     "distance": 1.56
+    },
+    {
+     "key": "pre-fall-2013",
+     "distance": 1.62
+    },
+    {
+     "key": "resort-2025",
+     "distance": 1.78
+    },
+    {
+     "key": "resort-2022",
+     "distance": 1.78
+    }
+   ],
+   "map_xy": [
+    0.091,
+    -1.282
+   ]
+  },
+  "spring-2017": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2016",
+     "distance": 0.81
+    },
+    {
+     "key": "fall-2017",
+     "distance": 0.82
+    },
+    {
+     "key": "spring-2020",
+     "distance": 0.99
+    },
+    {
+     "key": "fall-2009",
+     "distance": 1.02
+    },
+    {
+     "key": "spring-2014",
+     "distance": 1.1
+    }
+   ],
+   "map_xy": [
+    0.4,
+    -0.497
+   ]
+  },
+  "resort-2017": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2016",
+     "distance": 0.57
+    },
+    {
+     "key": "fall-2002",
+     "distance": 1.4
+    },
+    {
+     "key": "resort-2014",
+     "distance": 1.47
+    },
+    {
+     "key": "resort-2023",
+     "distance": 1.64
+    },
+    {
+     "key": "resort-2024",
+     "distance": 1.67
+    }
+   ],
+   "map_xy": [
+    -0.017,
+    -2.096
+   ]
+  },
+  "fall-2017": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2017",
+     "distance": 0.82
+    },
+    {
+     "key": "spring-2016",
+     "distance": 0.84
+    },
+    {
+     "key": "fall-2009",
+     "distance": 0.95
+    },
+    {
+     "key": "spring-2020",
+     "distance": 1.13
+    },
+    {
+     "key": "pre-fall-2017",
+     "distance": 1.14
+    }
+   ],
+   "map_xy": [
+    0.31,
+    -0.256
+   ]
+  },
+  "pre-fall-2017": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2016",
+     "distance": 0.76
+    },
+    {
+     "key": "fall-2017",
+     "distance": 1.14
+    },
+    {
+     "key": "spring-2017",
+     "distance": 1.22
+    },
+    {
+     "key": "spring-2020",
+     "distance": 1.42
+    },
+    {
+     "key": "spring-2021",
+     "distance": 1.43
+    }
+   ],
+   "map_xy": [
+    1.238,
+    -0.87
+   ]
+  },
+  "spring-2018": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2020",
+     "distance": 0.45
+    },
+    {
+     "key": "spring-2024",
+     "distance": 0.7
+    },
+    {
+     "key": "spring-2019",
+     "distance": 0.7
+    },
+    {
+     "key": "fall-2024",
+     "distance": 0.81
+    },
+    {
+     "key": "fall-2020",
+     "distance": 0.87
+    }
+   ],
+   "map_xy": [
+    1.067,
+    0.192
+   ]
+  },
+  "fall-2018": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2024",
+     "distance": 0.69
+    },
+    {
+     "key": "fall-2011",
+     "distance": 0.79
+    },
+    {
+     "key": "fall-2023",
+     "distance": 0.81
+    },
+    {
+     "key": "fall-2020",
+     "distance": 0.85
+    },
+    {
+     "key": "fall-2019",
+     "distance": 0.87
+    }
+   ],
+   "map_xy": [
+    1.569,
+    0.875
+   ]
+  },
+  "spring-2019": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2018",
+     "distance": 0.7
+    },
+    {
+     "key": "spring-2024",
+     "distance": 0.8
+    },
+    {
+     "key": "spring-2016",
+     "distance": 0.82
+    },
+    {
+     "key": "spring-2020",
+     "distance": 0.85
+    },
+    {
+     "key": "resort-2024",
+     "distance": 0.94
+    }
+   ],
+   "map_xy": [
+    0.928,
+    -0.076
+   ]
+  },
+  "resort-2019": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "pre-fall-2019",
+     "distance": 1.04
+    },
+    {
+     "key": "resort-2024",
+     "distance": 1.09
+    },
+    {
+     "key": "fall-2002",
+     "distance": 1.44
+    },
+    {
+     "key": "resort-2009",
+     "distance": 1.52
+    },
+    {
+     "key": "spring-2019",
+     "distance": 1.66
+    }
+   ],
+   "map_xy": [
+    -0.176,
+    -0.502
+   ]
+  },
+  "fall-2019": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2011",
+     "distance": 0.8
+    },
+    {
+     "key": "fall-2018",
+     "distance": 0.87
+    },
+    {
+     "key": "spring-2018",
+     "distance": 0.88
+    },
+    {
+     "key": "spring-2024",
+     "distance": 0.92
+    },
+    {
+     "key": "spring-2020",
+     "distance": 0.98
+    }
+   ],
+   "map_xy": [
+    0.709,
+    0.839
+   ]
+  },
+  "pre-fall-2019": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "resort-2019",
+     "distance": 1.04
+    },
+    {
+     "key": "resort-2020",
+     "distance": 1.26
+    },
+    {
+     "key": "resort-2024",
+     "distance": 1.32
+    },
+    {
+     "key": "spring-2019",
+     "distance": 1.34
+    },
+    {
+     "key": "resort-2022",
+     "distance": 1.39
+    }
+   ],
+   "map_xy": [
+    0.309,
+    0.011
+   ]
+  },
+  "spring-2020": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2018",
+     "distance": 0.45
+    },
+    {
+     "key": "fall-2020",
+     "distance": 0.83
+    },
+    {
+     "key": "spring-2019",
+     "distance": 0.85
+    },
+    {
+     "key": "spring-2016",
+     "distance": 0.87
+    },
+    {
+     "key": "fall-2024",
+     "distance": 0.95
+    }
+   ],
+   "map_xy": [
+    0.954,
+    0.296
+   ]
+  },
+  "resort-2020": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "resort-2022",
+     "distance": 1.05
+    },
+    {
+     "key": "resort-2011",
+     "distance": 1.25
+    },
+    {
+     "key": "pre-fall-2019",
+     "distance": 1.26
+    },
+    {
+     "key": "resort-2025",
+     "distance": 1.46
+    },
+    {
+     "key": "spring-2016",
+     "distance": 1.5
+    }
+   ],
+   "map_xy": [
+    1.012,
+    0.072
+   ]
+  },
+  "fall-2020": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2023",
+     "distance": 0.64
+    },
+    {
+     "key": "spring-2020",
+     "distance": 0.83
+    },
+    {
+     "key": "fall-2018",
+     "distance": 0.85
+    },
+    {
+     "key": "spring-2018",
+     "distance": 0.87
+    },
+    {
+     "key": "fall-2011",
+     "distance": 0.93
+    }
+   ],
+   "map_xy": [
+    1.372,
+    0.923
+   ]
+  },
+  "spring-2021": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "pre-fall-2017",
+     "distance": 1.43
+    },
+    {
+     "key": "spring-2016",
+     "distance": 1.47
+    },
+    {
+     "key": "resort-2025",
+     "distance": 1.64
+    },
+    {
+     "key": "spring-2019",
+     "distance": 1.69
+    },
+    {
+     "key": "resort-2023",
+     "distance": 1.7
+    }
+   ],
+   "map_xy": [
+    2.245,
+    -0.56
+   ]
+  },
+  "fall-2021": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "pre-fall-2024",
+     "distance": 1.45
+    },
+    {
+     "key": "spring-2019",
+     "distance": 1.62
+    },
+    {
+     "key": "fall-2024",
+     "distance": 1.67
+    },
+    {
+     "key": "fall-2016",
+     "distance": 1.67
+    },
+    {
+     "key": "resort-2024",
+     "distance": 1.68
+    }
+   ],
+   "map_xy": [
+    2.015,
+    -0.335
+   ]
+  },
+  "pre-fall-2021": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "pre-fall-2024",
+     "distance": 1.66
+    },
+    {
+     "key": "fall-2021",
+     "distance": 2.51
+    },
+    {
+     "key": "resort-2023",
+     "distance": 2.66
+    },
+    {
+     "key": "resort-2019",
+     "distance": 2.67
+    },
+    {
+     "key": "resort-2017",
+     "distance": 2.67
+    }
+   ],
+   "map_xy": [
+    1.154,
+    -1.774
+   ]
+  },
+  "spring-2022": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2022",
+     "distance": 0.9
+    },
+    {
+     "key": "spring-2020",
+     "distance": 1.17
+    },
+    {
+     "key": "fall-2016",
+     "distance": 1.27
+    },
+    {
+     "key": "fall-2014",
+     "distance": 1.42
+    },
+    {
+     "key": "spring-2017",
+     "distance": 1.46
+    }
+   ],
+   "map_xy": [
+    1.306,
+    0.167
+   ]
+  },
+  "resort-2022": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2011",
+     "distance": 0.56
+    },
+    {
+     "key": "resort-2020",
+     "distance": 1.05
+    },
+    {
+     "key": "fall-2017",
+     "distance": 1.24
+    },
+    {
+     "key": "pre-fall-2019",
+     "distance": 1.39
+    },
+    {
+     "key": "spring-2016",
+     "distance": 1.49
+    }
+   ],
+   "map_xy": [
+    0.564,
+    -0.413
+   ]
+  },
+  "fall-2022": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2022",
+     "distance": 0.9
+    },
+    {
+     "key": "fall-2020",
+     "distance": 1.13
+    },
+    {
+     "key": "fall-2016",
+     "distance": 1.2
+    },
+    {
+     "key": "fall-2024",
+     "distance": 1.2
+    },
+    {
+     "key": "fall-2023",
+     "distance": 1.25
+    }
+   ],
+   "map_xy": [
+    1.814,
+    0.809
+   ]
+  },
+  "pre-fall-2022": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2021",
+     "distance": 2.27
+    },
+    {
+     "key": "pre-fall-2024",
+     "distance": 2.6
+    },
+    {
+     "key": "fall-2022",
+     "distance": 2.66
+    },
+    {
+     "key": "spring-2022",
+     "distance": 2.83
+    },
+    {
+     "key": "spring-2021",
+     "distance": 2.89
+    }
+   ],
+   "map_xy": [
+    3.589,
+    -0.456
+   ]
+  },
+  "spring-2023": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2024",
+     "distance": 0.95
+    },
+    {
+     "key": "fall-2018",
+     "distance": 1.17
+    },
+    {
+     "key": "spring-2018",
+     "distance": 1.38
+    },
+    {
+     "key": "spring-2024",
+     "distance": 1.39
+    },
+    {
+     "key": "fall-2020",
+     "distance": 1.48
+    }
+   ],
+   "map_xy": [
+    2.322,
+    0.142
+   ]
+  },
+  "resort-2023": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2025",
+     "distance": 1.02
+    },
+    {
+     "key": "pre-fall-2016",
+     "distance": 1.52
+    },
+    {
+     "key": "resort-2020",
+     "distance": 1.56
+    },
+    {
+     "key": "resort-2022",
+     "distance": 1.63
+    },
+    {
+     "key": "resort-2017",
+     "distance": 1.64
+    }
+   ],
+   "map_xy": [
+    1.083,
+    -1.418
+   ]
+  },
+  "fall-2023": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2020",
+     "distance": 0.64
+    },
+    {
+     "key": "fall-2018",
+     "distance": 0.81
+    },
+    {
+     "key": "fall-2011",
+     "distance": 1.07
+    },
+    {
+     "key": "spring-2020",
+     "distance": 1.18
+    },
+    {
+     "key": "fall-2024",
+     "distance": 1.21
+    }
+   ],
+   "map_xy": [
+    1.644,
+    1.129
+   ]
+  },
+  "pre-fall-2023": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "resort-2011",
+     "distance": 1.49
+    },
+    {
+     "key": "fall-2015",
+     "distance": 1.91
+    },
+    {
+     "key": "resort-2022",
+     "distance": 1.91
+    },
+    {
+     "key": "resort-2020",
+     "distance": 1.95
+    },
+    {
+     "key": "fall-2014",
+     "distance": 2.05
+    }
+   ],
+   "map_xy": [
+    0.747,
+    1.151
+   ]
+  },
+  "spring-2024": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2018",
+     "distance": 0.7
+    },
+    {
+     "key": "spring-2019",
+     "distance": 0.8
+    },
+    {
+     "key": "fall-2024",
+     "distance": 0.9
+    },
+    {
+     "key": "fall-2019",
+     "distance": 0.92
+    },
+    {
+     "key": "spring-2020",
+     "distance": 1.03
+    }
+   ],
+   "map_xy": [
+    1.04,
+    0.015
+   ]
+  },
+  "resort-2024": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "spring-2019",
+     "distance": 0.94
+    },
+    {
+     "key": "fall-2002",
+     "distance": 1.01
+    },
+    {
+     "key": "resort-2019",
+     "distance": 1.09
+    },
+    {
+     "key": "spring-2024",
+     "distance": 1.28
+    },
+    {
+     "key": "pre-fall-2019",
+     "distance": 1.32
+    }
+   ],
+   "map_xy": [
+    0.671,
+    -0.734
+   ]
+  },
+  "fall-2024": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2018",
+     "distance": 0.69
+    },
+    {
+     "key": "spring-2018",
+     "distance": 0.81
+    },
+    {
+     "key": "spring-2024",
+     "distance": 0.9
+    },
+    {
+     "key": "fall-2020",
+     "distance": 0.95
+    },
+    {
+     "key": "spring-2020",
+     "distance": 0.95
+    }
+   ],
+   "map_xy": [
+    1.536,
+    0.476
+   ]
+  },
+  "pre-fall-2024": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2021",
+     "distance": 1.45
+    },
+    {
+     "key": "pre-fall-2021",
+     "distance": 1.66
+    },
+    {
+     "key": "resort-2022",
+     "distance": 1.9
+    },
+    {
+     "key": "pre-fall-2019",
+     "distance": 1.93
+    },
+    {
+     "key": "fall-2016",
+     "distance": 1.95
+    }
+   ],
+   "map_xy": [
+    1.145,
+    -0.554
+   ]
+  },
+  "spring-2025": {
+   "cluster": 2,
+   "nearest": [
+    {
+     "key": "fall-2024",
+     "distance": 1.0
+    },
+    {
+     "key": "spring-2018",
+     "distance": 1.13
+    },
+    {
+     "key": "spring-2020",
+     "distance": 1.23
+    },
+    {
+     "key": "fall-2019",
+     "distance": 1.29
+    },
+    {
+     "key": "spring-2015",
+     "distance": 1.29
+    }
+   ],
+   "map_xy": [
+    1.027,
+    0.311
+   ]
+  },
+  "resort-2025": {
+   "cluster": 0,
+   "nearest": [
+    {
+     "key": "resort-2023",
+     "distance": 1.02
+    },
+    {
+     "key": "resort-2020",
+     "distance": 1.46
+    },
+    {
+     "key": "spring-2021",
+     "distance": 1.64
+    },
+    {
+     "key": "pre-fall-2017",
+     "distance": 1.7
+    },
+    {
+     "key": "spring-2016",
+     "distance": 1.72
+    }
+   ],
+   "map_xy": [
+    1.026,
+    -1.072
+   ]
+  }
+ }
+}

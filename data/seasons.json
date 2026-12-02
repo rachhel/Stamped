@@ -1,0 +1,3145 @@
+{
+ "spring-1988": {
+  "key": "spring-1988",
+  "label": "Spring 1988",
+  "season": "spring",
+  "year": 1988,
+  "n_shows": 1,
+  "n_houses": 1,
+  "groups": {
+   "couture": 1
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 1,
+   "tailoring": 0,
+   "real-life dressing": 0,
+   "heritage": 1,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 100.0,
+   "craft": 100.0,
+   "tailoring": 0.0,
+   "real-life dressing": 0.0,
+   "heritage": 100.0,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "fall-1988": {
+  "key": "fall-1988",
+  "label": "Fall 1988",
+  "season": "fall",
+  "year": 1988,
+  "n_shows": 2,
+  "n_houses": 2,
+  "groups": {
+   "couture": 1,
+   "ready-to-wear": 1
+  },
+  "theme_count": {
+   "romance": 0,
+   "craft": 1,
+   "tailoring": 1,
+   "real-life dressing": 0,
+   "heritage": 0,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 0.0,
+   "craft": 50.0,
+   "tailoring": 50.0,
+   "real-life dressing": 0.0,
+   "heritage": 0.0,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "spring-1991": {
+  "key": "spring-1991",
+  "label": "Spring 1991",
+  "season": "spring",
+  "year": 1991,
+  "n_shows": 3,
+  "n_houses": 3,
+  "groups": {
+   "ready-to-wear": 3
+  },
+  "theme_count": {
+   "romance": 0,
+   "craft": 2,
+   "tailoring": 1,
+   "real-life dressing": 0,
+   "heritage": 1,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 0.0,
+   "craft": 66.7,
+   "tailoring": 33.3,
+   "real-life dressing": 0.0,
+   "heritage": 33.3,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "fall-1991": {
+  "key": "fall-1991",
+  "label": "Fall 1991",
+  "season": "fall",
+  "year": 1991,
+  "n_shows": 3,
+  "n_houses": 3,
+  "groups": {
+   "ready-to-wear": 3
+  },
+  "theme_count": {
+   "romance": 0,
+   "craft": 0,
+   "tailoring": 1,
+   "real-life dressing": 0,
+   "heritage": 1,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 0.0,
+   "craft": 0.0,
+   "tailoring": 33.3,
+   "real-life dressing": 0.0,
+   "heritage": 33.3,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "spring-1992": {
+  "key": "spring-1992",
+  "label": "Spring 1992",
+  "season": "spring",
+  "year": 1992,
+  "n_shows": 6,
+  "n_houses": 6,
+  "groups": {
+   "ready-to-wear": 6
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 1,
+   "tailoring": 1,
+   "real-life dressing": 2,
+   "heritage": 2,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 16.7,
+   "craft": 16.7,
+   "tailoring": 16.7,
+   "real-life dressing": 33.3,
+   "heritage": 33.3,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "fall-1992": {
+  "key": "fall-1992",
+  "label": "Fall 1992",
+  "season": "fall",
+  "year": 1992,
+  "n_shows": 2,
+  "n_houses": 2,
+  "groups": {
+   "ready-to-wear": 2
+  },
+  "theme_count": {
+   "romance": 0,
+   "craft": 0,
+   "tailoring": 0,
+   "real-life dressing": 0,
+   "heritage": 0,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 0.0,
+   "craft": 0.0,
+   "tailoring": 0.0,
+   "real-life dressing": 0.0,
+   "heritage": 0.0,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "spring-1993": {
+  "key": "spring-1993",
+  "label": "Spring 1993",
+  "season": "spring",
+  "year": 1993,
+  "n_shows": 8,
+  "n_houses": 7,
+  "groups": {
+   "ready-to-wear": 7,
+   "couture": 1
+  },
+  "theme_count": {
+   "romance": 2,
+   "craft": 2,
+   "tailoring": 3,
+   "real-life dressing": 1,
+   "heritage": 3,
+   "experimentation": 1
+  },
+  "theme_share": {
+   "romance": 25.0,
+   "craft": 25.0,
+   "tailoring": 37.5,
+   "real-life dressing": 12.5,
+   "heritage": 37.5,
+   "experimentation": 12.5
+  },
+  "offered": false
+ },
+ "fall-1993": {
+  "key": "fall-1993",
+  "label": "Fall 1993",
+  "season": "fall",
+  "year": 1993,
+  "n_shows": 3,
+  "n_houses": 3,
+  "groups": {
+   "ready-to-wear": 3
+  },
+  "theme_count": {
+   "romance": 0,
+   "craft": 0,
+   "tailoring": 0,
+   "real-life dressing": 0,
+   "heritage": 0,
+   "experimentation": 1
+  },
+  "theme_share": {
+   "romance": 0.0,
+   "craft": 0.0,
+   "tailoring": 0.0,
+   "real-life dressing": 0.0,
+   "heritage": 0.0,
+   "experimentation": 33.3
+  },
+  "offered": false
+ },
+ "spring-1994": {
+  "key": "spring-1994",
+  "label": "Spring 1994",
+  "season": "spring",
+  "year": 1994,
+  "n_shows": 9,
+  "n_houses": 9,
+  "groups": {
+   "ready-to-wear": 8,
+   "couture": 1
+  },
+  "theme_count": {
+   "romance": 2,
+   "craft": 2,
+   "tailoring": 2,
+   "real-life dressing": 1,
+   "heritage": 1,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 22.2,
+   "craft": 22.2,
+   "tailoring": 22.2,
+   "real-life dressing": 11.1,
+   "heritage": 11.1,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "fall-1994": {
+  "key": "fall-1994",
+  "label": "Fall 1994",
+  "season": "fall",
+  "year": 1994,
+  "n_shows": 8,
+  "n_houses": 8,
+  "groups": {
+   "ready-to-wear": 8
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 0,
+   "tailoring": 2,
+   "real-life dressing": 1,
+   "heritage": 1,
+   "experimentation": 1
+  },
+  "theme_share": {
+   "romance": 12.5,
+   "craft": 0.0,
+   "tailoring": 25.0,
+   "real-life dressing": 12.5,
+   "heritage": 12.5,
+   "experimentation": 12.5
+  },
+  "offered": false
+ },
+ "spring-1995": {
+  "key": "spring-1995",
+  "label": "Spring 1995",
+  "season": "spring",
+  "year": 1995,
+  "n_shows": 8,
+  "n_houses": 8,
+  "groups": {
+   "ready-to-wear": 8
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 1,
+   "tailoring": 5,
+   "real-life dressing": 0,
+   "heritage": 2,
+   "experimentation": 5
+  },
+  "theme_share": {
+   "romance": 12.5,
+   "craft": 12.5,
+   "tailoring": 62.5,
+   "real-life dressing": 0.0,
+   "heritage": 25.0,
+   "experimentation": 62.5
+  },
+  "offered": false
+ },
+ "fall-1995": {
+  "key": "fall-1995",
+  "label": "Fall 1995",
+  "season": "fall",
+  "year": 1995,
+  "n_shows": 12,
+  "n_houses": 12,
+  "groups": {
+   "ready-to-wear": 9,
+   "couture": 3
+  },
+  "theme_count": {
+   "romance": 2,
+   "craft": 0,
+   "tailoring": 5,
+   "real-life dressing": 2,
+   "heritage": 5,
+   "experimentation": 2
+  },
+  "theme_share": {
+   "romance": 16.7,
+   "craft": 0.0,
+   "tailoring": 41.7,
+   "real-life dressing": 16.7,
+   "heritage": 41.7,
+   "experimentation": 16.7
+  },
+  "offered": false
+ },
+ "spring-1996": {
+  "key": "spring-1996",
+  "label": "Spring 1996",
+  "season": "spring",
+  "year": 1996,
+  "n_shows": 9,
+  "n_houses": 9,
+  "groups": {
+   "ready-to-wear": 8,
+   "couture": 1
+  },
+  "theme_count": {
+   "romance": 2,
+   "craft": 3,
+   "tailoring": 2,
+   "real-life dressing": 1,
+   "heritage": 2,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 22.2,
+   "craft": 33.3,
+   "tailoring": 22.2,
+   "real-life dressing": 11.1,
+   "heritage": 22.2,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "fall-1996": {
+  "key": "fall-1996",
+  "label": "Fall 1996",
+  "season": "fall",
+  "year": 1996,
+  "n_shows": 10,
+  "n_houses": 10,
+  "groups": {
+   "ready-to-wear": 8,
+   "couture": 2
+  },
+  "theme_count": {
+   "romance": 2,
+   "craft": 1,
+   "tailoring": 1,
+   "real-life dressing": 0,
+   "heritage": 1,
+   "experimentation": 1
+  },
+  "theme_share": {
+   "romance": 20.0,
+   "craft": 10.0,
+   "tailoring": 10.0,
+   "real-life dressing": 0.0,
+   "heritage": 10.0,
+   "experimentation": 10.0
+  },
+  "offered": false
+ },
+ "spring-1997": {
+  "key": "spring-1997",
+  "label": "Spring 1997",
+  "season": "spring",
+  "year": 1997,
+  "n_shows": 11,
+  "n_houses": 11,
+  "groups": {
+   "ready-to-wear": 8,
+   "couture": 3
+  },
+  "theme_count": {
+   "romance": 2,
+   "craft": 4,
+   "tailoring": 3,
+   "real-life dressing": 0,
+   "heritage": 4,
+   "experimentation": 4
+  },
+  "theme_share": {
+   "romance": 18.2,
+   "craft": 36.4,
+   "tailoring": 27.3,
+   "real-life dressing": 0.0,
+   "heritage": 36.4,
+   "experimentation": 36.4
+  },
+  "offered": false
+ },
+ "fall-1997": {
+  "key": "fall-1997",
+  "label": "Fall 1997",
+  "season": "fall",
+  "year": 1997,
+  "n_shows": 10,
+  "n_houses": 10,
+  "groups": {
+   "ready-to-wear": 8,
+   "couture": 2
+  },
+  "theme_count": {
+   "romance": 5,
+   "craft": 4,
+   "tailoring": 2,
+   "real-life dressing": 1,
+   "heritage": 3,
+   "experimentation": 1
+  },
+  "theme_share": {
+   "romance": 50.0,
+   "craft": 40.0,
+   "tailoring": 20.0,
+   "real-life dressing": 10.0,
+   "heritage": 30.0,
+   "experimentation": 10.0
+  },
+  "offered": false
+ },
+ "spring-1998": {
+  "key": "spring-1998",
+  "label": "Spring 1998",
+  "season": "spring",
+  "year": 1998,
+  "n_shows": 13,
+  "n_houses": 12,
+  "groups": {
+   "ready-to-wear": 11,
+   "menswear": 1,
+   "couture": 1
+  },
+  "theme_count": {
+   "romance": 2,
+   "craft": 0,
+   "tailoring": 3,
+   "real-life dressing": 1,
+   "heritage": 3,
+   "experimentation": 2
+  },
+  "theme_share": {
+   "romance": 15.4,
+   "craft": 0.0,
+   "tailoring": 23.1,
+   "real-life dressing": 7.7,
+   "heritage": 23.1,
+   "experimentation": 15.4
+  },
+  "offered": false
+ },
+ "fall-1998": {
+  "key": "fall-1998",
+  "label": "Fall 1998",
+  "season": "fall",
+  "year": 1998,
+  "n_shows": 9,
+  "n_houses": 9,
+  "groups": {
+   "ready-to-wear": 9
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 1,
+   "tailoring": 2,
+   "real-life dressing": 2,
+   "heritage": 3,
+   "experimentation": 2
+  },
+  "theme_share": {
+   "romance": 11.1,
+   "craft": 11.1,
+   "tailoring": 22.2,
+   "real-life dressing": 22.2,
+   "heritage": 33.3,
+   "experimentation": 22.2
+  },
+  "offered": false
+ },
+ "spring-1999": {
+  "key": "spring-1999",
+  "label": "Spring 1999",
+  "season": "spring",
+  "year": 1999,
+  "n_shows": 19,
+  "n_houses": 19,
+  "groups": {
+   "ready-to-wear": 15,
+   "couture": 3,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 3,
+   "craft": 5,
+   "tailoring": 6,
+   "real-life dressing": 2,
+   "heritage": 8,
+   "experimentation": 2
+  },
+  "theme_share": {
+   "romance": 15.8,
+   "craft": 26.3,
+   "tailoring": 31.6,
+   "real-life dressing": 10.5,
+   "heritage": 42.1,
+   "experimentation": 10.5
+  },
+  "offered": false
+ },
+ "fall-1999": {
+  "key": "fall-1999",
+  "label": "Fall 1999",
+  "season": "fall",
+  "year": 1999,
+  "n_shows": 16,
+  "n_houses": 15,
+  "groups": {
+   "ready-to-wear": 12,
+   "couture": 3,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 4,
+   "craft": 3,
+   "tailoring": 4,
+   "real-life dressing": 1,
+   "heritage": 9,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 25.0,
+   "craft": 18.8,
+   "tailoring": 25.0,
+   "real-life dressing": 6.2,
+   "heritage": 56.2,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "spring-2000": {
+  "key": "spring-2000",
+  "label": "Spring 2000",
+  "season": "spring",
+  "year": 2000,
+  "n_shows": 66,
+  "n_houses": 66,
+  "groups": {
+   "ready-to-wear": 65,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 12,
+   "craft": 33,
+   "tailoring": 15,
+   "real-life dressing": 16,
+   "heritage": 6,
+   "experimentation": 10
+  },
+  "theme_share": {
+   "romance": 18.2,
+   "craft": 50.0,
+   "tailoring": 22.7,
+   "real-life dressing": 24.2,
+   "heritage": 9.1,
+   "experimentation": 15.2
+  },
+  "offered": true
+ },
+ "fall-2000": {
+  "key": "fall-2000",
+  "label": "Fall 2000",
+  "season": "fall",
+  "year": 2000,
+  "n_shows": 67,
+  "n_houses": 65,
+  "groups": {
+   "ready-to-wear": 64,
+   "couture": 3
+  },
+  "theme_count": {
+   "romance": 5,
+   "craft": 32,
+   "tailoring": 21,
+   "real-life dressing": 15,
+   "heritage": 7,
+   "experimentation": 8
+  },
+  "theme_share": {
+   "romance": 7.5,
+   "craft": 47.8,
+   "tailoring": 31.3,
+   "real-life dressing": 22.4,
+   "heritage": 10.4,
+   "experimentation": 11.9
+  },
+  "offered": true
+ },
+ "spring-2001": {
+  "key": "spring-2001",
+  "label": "Spring 2001",
+  "season": "spring",
+  "year": 2001,
+  "n_shows": 69,
+  "n_houses": 64,
+  "groups": {
+   "ready-to-wear": 62,
+   "couture": 7
+  },
+  "theme_count": {
+   "romance": 13,
+   "craft": 32,
+   "tailoring": 36,
+   "real-life dressing": 17,
+   "heritage": 8,
+   "experimentation": 5
+  },
+  "theme_share": {
+   "romance": 18.8,
+   "craft": 46.4,
+   "tailoring": 52.2,
+   "real-life dressing": 24.6,
+   "heritage": 11.6,
+   "experimentation": 7.2
+  },
+  "offered": true
+ },
+ "fall-2001": {
+  "key": "fall-2001",
+  "label": "Fall 2001",
+  "season": "fall",
+  "year": 2001,
+  "n_shows": 70,
+  "n_houses": 65,
+  "groups": {
+   "ready-to-wear": 62,
+   "couture": 7,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 10,
+   "craft": 27,
+   "tailoring": 43,
+   "real-life dressing": 24,
+   "heritage": 6,
+   "experimentation": 10
+  },
+  "theme_share": {
+   "romance": 14.3,
+   "craft": 38.6,
+   "tailoring": 61.4,
+   "real-life dressing": 34.3,
+   "heritage": 8.6,
+   "experimentation": 14.3
+  },
+  "offered": true
+ },
+ "spring-2002": {
+  "key": "spring-2002",
+  "label": "Spring 2002",
+  "season": "spring",
+  "year": 2002,
+  "n_shows": 71,
+  "n_houses": 64,
+  "groups": {
+   "ready-to-wear": 61,
+   "couture": 9,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 25,
+   "craft": 43,
+   "tailoring": 38,
+   "real-life dressing": 17,
+   "heritage": 8,
+   "experimentation": 7
+  },
+  "theme_share": {
+   "romance": 35.2,
+   "craft": 60.6,
+   "tailoring": 53.5,
+   "real-life dressing": 23.9,
+   "heritage": 11.3,
+   "experimentation": 9.9
+  },
+  "offered": true
+ },
+ "fall-2002": {
+  "key": "fall-2002",
+  "label": "Fall 2002",
+  "season": "fall",
+  "year": 2002,
+  "n_shows": 76,
+  "n_houses": 71,
+  "groups": {
+   "ready-to-wear": 68,
+   "couture": 7,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 18,
+   "craft": 30,
+   "tailoring": 32,
+   "real-life dressing": 23,
+   "heritage": 14,
+   "experimentation": 10
+  },
+  "theme_share": {
+   "romance": 23.7,
+   "craft": 39.5,
+   "tailoring": 42.1,
+   "real-life dressing": 30.3,
+   "heritage": 18.4,
+   "experimentation": 13.2
+  },
+  "offered": true
+ },
+ "spring-2003": {
+  "key": "spring-2003",
+  "label": "Spring 2003",
+  "season": "spring",
+  "year": 2003,
+  "n_shows": 74,
+  "n_houses": 69,
+  "groups": {
+   "ready-to-wear": 66,
+   "couture": 7,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 17,
+   "craft": 23,
+   "tailoring": 24,
+   "real-life dressing": 21,
+   "heritage": 5,
+   "experimentation": 11
+  },
+  "theme_share": {
+   "romance": 23.0,
+   "craft": 31.1,
+   "tailoring": 32.4,
+   "real-life dressing": 28.4,
+   "heritage": 6.8,
+   "experimentation": 14.9
+  },
+  "offered": true
+ },
+ "fall-2003": {
+  "key": "fall-2003",
+  "label": "Fall 2003",
+  "season": "fall",
+  "year": 2003,
+  "n_shows": 74,
+  "n_houses": 70,
+  "groups": {
+   "ready-to-wear": 67,
+   "couture": 6,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 15,
+   "craft": 26,
+   "tailoring": 17,
+   "real-life dressing": 16,
+   "heritage": 10,
+   "experimentation": 4
+  },
+  "theme_share": {
+   "romance": 20.3,
+   "craft": 35.1,
+   "tailoring": 23.0,
+   "real-life dressing": 21.6,
+   "heritage": 13.5,
+   "experimentation": 5.4
+  },
+  "offered": true
+ },
+ "spring-2004": {
+  "key": "spring-2004",
+  "label": "Spring 2004",
+  "season": "spring",
+  "year": 2004,
+  "n_shows": 73,
+  "n_houses": 69,
+  "groups": {
+   "ready-to-wear": 68,
+   "couture": 5
+  },
+  "theme_count": {
+   "romance": 14,
+   "craft": 26,
+   "tailoring": 21,
+   "real-life dressing": 18,
+   "heritage": 4,
+   "experimentation": 10
+  },
+  "theme_share": {
+   "romance": 19.2,
+   "craft": 35.6,
+   "tailoring": 28.8,
+   "real-life dressing": 24.7,
+   "heritage": 5.5,
+   "experimentation": 13.7
+  },
+  "offered": true
+ },
+ "fall-2004": {
+  "key": "fall-2004",
+  "label": "Fall 2004",
+  "season": "fall",
+  "year": 2004,
+  "n_shows": 76,
+  "n_houses": 72,
+  "groups": {
+   "ready-to-wear": 71,
+   "couture": 5
+  },
+  "theme_count": {
+   "romance": 19,
+   "craft": 27,
+   "tailoring": 23,
+   "real-life dressing": 22,
+   "heritage": 7,
+   "experimentation": 5
+  },
+  "theme_share": {
+   "romance": 25.0,
+   "craft": 35.5,
+   "tailoring": 30.3,
+   "real-life dressing": 28.9,
+   "heritage": 9.2,
+   "experimentation": 6.6
+  },
+  "offered": true
+ },
+ "spring-2005": {
+  "key": "spring-2005",
+  "label": "Spring 2005",
+  "season": "spring",
+  "year": 2005,
+  "n_shows": 106,
+  "n_houses": 78,
+  "groups": {
+   "ready-to-wear": 73,
+   "menswear": 28,
+   "couture": 5
+  },
+  "theme_count": {
+   "romance": 24,
+   "craft": 30,
+   "tailoring": 41,
+   "real-life dressing": 19,
+   "heritage": 5,
+   "experimentation": 8
+  },
+  "theme_share": {
+   "romance": 22.6,
+   "craft": 28.3,
+   "tailoring": 38.7,
+   "real-life dressing": 17.9,
+   "heritage": 4.7,
+   "experimentation": 7.5
+  },
+  "offered": true
+ },
+ "fall-2005": {
+  "key": "fall-2005",
+  "label": "Fall 2005",
+  "season": "fall",
+  "year": 2005,
+  "n_shows": 116,
+  "n_houses": 84,
+  "groups": {
+   "ready-to-wear": 74,
+   "menswear": 36,
+   "couture": 6
+  },
+  "theme_count": {
+   "romance": 27,
+   "craft": 37,
+   "tailoring": 54,
+   "real-life dressing": 23,
+   "heritage": 11,
+   "experimentation": 9
+  },
+  "theme_share": {
+   "romance": 23.3,
+   "craft": 31.9,
+   "tailoring": 46.6,
+   "real-life dressing": 19.8,
+   "heritage": 9.5,
+   "experimentation": 7.8
+  },
+  "offered": true
+ },
+ "spring-2006": {
+  "key": "spring-2006",
+  "label": "Spring 2006",
+  "season": "spring",
+  "year": 2006,
+  "n_shows": 129,
+  "n_houses": 92,
+  "groups": {
+   "ready-to-wear": 84,
+   "menswear": 40,
+   "couture": 5
+  },
+  "theme_count": {
+   "romance": 17,
+   "craft": 42,
+   "tailoring": 65,
+   "real-life dressing": 22,
+   "heritage": 15,
+   "experimentation": 11
+  },
+  "theme_share": {
+   "romance": 13.2,
+   "craft": 32.6,
+   "tailoring": 50.4,
+   "real-life dressing": 17.1,
+   "heritage": 11.6,
+   "experimentation": 8.5
+  },
+  "offered": true
+ },
+ "fall-2006": {
+  "key": "fall-2006",
+  "label": "Fall 2006",
+  "season": "fall",
+  "year": 2006,
+  "n_shows": 139,
+  "n_houses": 96,
+  "groups": {
+   "ready-to-wear": 89,
+   "menswear": 44,
+   "couture": 6
+  },
+  "theme_count": {
+   "romance": 22,
+   "craft": 40,
+   "tailoring": 72,
+   "real-life dressing": 27,
+   "heritage": 12,
+   "experimentation": 13
+  },
+  "theme_share": {
+   "romance": 15.8,
+   "craft": 28.8,
+   "tailoring": 51.8,
+   "real-life dressing": 19.4,
+   "heritage": 8.6,
+   "experimentation": 9.4
+  },
+  "offered": true
+ },
+ "spring-2007": {
+  "key": "spring-2007",
+  "label": "Spring 2007",
+  "season": "spring",
+  "year": 2007,
+  "n_shows": 144,
+  "n_houses": 105,
+  "groups": {
+   "ready-to-wear": 95,
+   "menswear": 43,
+   "couture": 6
+  },
+  "theme_count": {
+   "romance": 27,
+   "craft": 45,
+   "tailoring": 60,
+   "real-life dressing": 28,
+   "heritage": 12,
+   "experimentation": 19
+  },
+  "theme_share": {
+   "romance": 18.8,
+   "craft": 31.2,
+   "tailoring": 41.7,
+   "real-life dressing": 19.4,
+   "heritage": 8.3,
+   "experimentation": 13.2
+  },
+  "offered": true
+ },
+ "resort-2007": {
+  "key": "resort-2007",
+  "label": "Resort 2007",
+  "season": "resort",
+  "year": 2007,
+  "n_shows": 4,
+  "n_houses": 4,
+  "groups": {
+   "pre-collections": 4
+  },
+  "theme_count": {
+   "romance": 0,
+   "craft": 2,
+   "tailoring": 1,
+   "real-life dressing": 1,
+   "heritage": 0,
+   "experimentation": 1
+  },
+  "theme_share": {
+   "romance": 0.0,
+   "craft": 50.0,
+   "tailoring": 25.0,
+   "real-life dressing": 25.0,
+   "heritage": 0.0,
+   "experimentation": 25.0
+  },
+  "offered": false
+ },
+ "fall-2007": {
+  "key": "fall-2007",
+  "label": "Fall 2007",
+  "season": "fall",
+  "year": 2007,
+  "n_shows": 164,
+  "n_houses": 120,
+  "groups": {
+   "ready-to-wear": 113,
+   "menswear": 45,
+   "couture": 6
+  },
+  "theme_count": {
+   "romance": 27,
+   "craft": 52,
+   "tailoring": 74,
+   "real-life dressing": 32,
+   "heritage": 14,
+   "experimentation": 19
+  },
+  "theme_share": {
+   "romance": 16.5,
+   "craft": 31.7,
+   "tailoring": 45.1,
+   "real-life dressing": 19.5,
+   "heritage": 8.5,
+   "experimentation": 11.6
+  },
+  "offered": true
+ },
+ "spring-2008": {
+  "key": "spring-2008",
+  "label": "Spring 2008",
+  "season": "spring",
+  "year": 2008,
+  "n_shows": 167,
+  "n_houses": 119,
+  "groups": {
+   "ready-to-wear": 112,
+   "menswear": 48,
+   "couture": 7
+  },
+  "theme_count": {
+   "romance": 31,
+   "craft": 46,
+   "tailoring": 84,
+   "real-life dressing": 33,
+   "heritage": 13,
+   "experimentation": 19
+  },
+  "theme_share": {
+   "romance": 18.6,
+   "craft": 27.5,
+   "tailoring": 50.3,
+   "real-life dressing": 19.8,
+   "heritage": 7.8,
+   "experimentation": 11.4
+  },
+  "offered": true
+ },
+ "resort-2008": {
+  "key": "resort-2008",
+  "label": "Resort 2008",
+  "season": "resort",
+  "year": 2008,
+  "n_shows": 41,
+  "n_houses": 41,
+  "groups": {
+   "pre-collections": 41
+  },
+  "theme_count": {
+   "romance": 4,
+   "craft": 13,
+   "tailoring": 6,
+   "real-life dressing": 5,
+   "heritage": 4,
+   "experimentation": 1
+  },
+  "theme_share": {
+   "romance": 9.8,
+   "craft": 31.7,
+   "tailoring": 14.6,
+   "real-life dressing": 12.2,
+   "heritage": 9.8,
+   "experimentation": 2.4
+  },
+  "offered": false
+ },
+ "fall-2008": {
+  "key": "fall-2008",
+  "label": "Fall 2008",
+  "season": "fall",
+  "year": 2008,
+  "n_shows": 172,
+  "n_houses": 126,
+  "groups": {
+   "ready-to-wear": 119,
+   "menswear": 46,
+   "couture": 7
+  },
+  "theme_count": {
+   "romance": 22,
+   "craft": 47,
+   "tailoring": 85,
+   "real-life dressing": 42,
+   "heritage": 24,
+   "experimentation": 17
+  },
+  "theme_share": {
+   "romance": 12.8,
+   "craft": 27.3,
+   "tailoring": 49.4,
+   "real-life dressing": 24.4,
+   "heritage": 14.0,
+   "experimentation": 9.9
+  },
+  "offered": true
+ },
+ "pre-fall-2008": {
+  "key": "pre-fall-2008",
+  "label": "Pre-Fall 2008",
+  "season": "pre-fall",
+  "year": 2008,
+  "n_shows": 24,
+  "n_houses": 24,
+  "groups": {
+   "pre-collections": 24
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 7,
+   "tailoring": 8,
+   "real-life dressing": 2,
+   "heritage": 1,
+   "experimentation": 1
+  },
+  "theme_share": {
+   "romance": 4.2,
+   "craft": 29.2,
+   "tailoring": 33.3,
+   "real-life dressing": 8.3,
+   "heritage": 4.2,
+   "experimentation": 4.2
+  },
+  "offered": false
+ },
+ "spring-2009": {
+  "key": "spring-2009",
+  "label": "Spring 2009",
+  "season": "spring",
+  "year": 2009,
+  "n_shows": 170,
+  "n_houses": 132,
+  "groups": {
+   "ready-to-wear": 128,
+   "menswear": 35,
+   "couture": 7
+  },
+  "theme_count": {
+   "romance": 25,
+   "craft": 56,
+   "tailoring": 62,
+   "real-life dressing": 29,
+   "heritage": 23,
+   "experimentation": 15
+  },
+  "theme_share": {
+   "romance": 14.7,
+   "craft": 32.9,
+   "tailoring": 36.5,
+   "real-life dressing": 17.1,
+   "heritage": 13.5,
+   "experimentation": 8.8
+  },
+  "offered": true
+ },
+ "resort-2009": {
+  "key": "resort-2009",
+  "label": "Resort 2009",
+  "season": "resort",
+  "year": 2009,
+  "n_shows": 60,
+  "n_houses": 60,
+  "groups": {
+   "pre-collections": 60
+  },
+  "theme_count": {
+   "romance": 7,
+   "craft": 12,
+   "tailoring": 17,
+   "real-life dressing": 10,
+   "heritage": 4,
+   "experimentation": 3
+  },
+  "theme_share": {
+   "romance": 11.7,
+   "craft": 20.0,
+   "tailoring": 28.3,
+   "real-life dressing": 16.7,
+   "heritage": 6.7,
+   "experimentation": 5.0
+  },
+  "offered": true
+ },
+ "fall-2009": {
+  "key": "fall-2009",
+  "label": "Fall 2009",
+  "season": "fall",
+  "year": 2009,
+  "n_shows": 153,
+  "n_houses": 143,
+  "groups": {
+   "ready-to-wear": 141,
+   "couture": 7,
+   "menswear": 5
+  },
+  "theme_count": {
+   "romance": 23,
+   "craft": 51,
+   "tailoring": 53,
+   "real-life dressing": 37,
+   "heritage": 17,
+   "experimentation": 17
+  },
+  "theme_share": {
+   "romance": 15.0,
+   "craft": 33.3,
+   "tailoring": 34.6,
+   "real-life dressing": 24.2,
+   "heritage": 11.1,
+   "experimentation": 11.1
+  },
+  "offered": true
+ },
+ "pre-fall-2009": {
+  "key": "pre-fall-2009",
+  "label": "Pre-Fall 2009",
+  "season": "pre-fall",
+  "year": 2009,
+  "n_shows": 44,
+  "n_houses": 44,
+  "groups": {
+   "pre-collections": 44
+  },
+  "theme_count": {
+   "romance": 2,
+   "craft": 9,
+   "tailoring": 6,
+   "real-life dressing": 7,
+   "heritage": 4,
+   "experimentation": 5
+  },
+  "theme_share": {
+   "romance": 4.5,
+   "craft": 20.5,
+   "tailoring": 13.6,
+   "real-life dressing": 15.9,
+   "heritage": 9.1,
+   "experimentation": 11.4
+  },
+  "offered": false
+ },
+ "spring-2010": {
+  "key": "spring-2010",
+  "label": "Spring 2010",
+  "season": "spring",
+  "year": 2010,
+  "n_shows": 155,
+  "n_houses": 150,
+  "groups": {
+   "ready-to-wear": 149,
+   "couture": 6
+  },
+  "theme_count": {
+   "romance": 38,
+   "craft": 52,
+   "tailoring": 49,
+   "real-life dressing": 36,
+   "heritage": 18,
+   "experimentation": 20
+  },
+  "theme_share": {
+   "romance": 24.5,
+   "craft": 33.5,
+   "tailoring": 31.6,
+   "real-life dressing": 23.2,
+   "heritage": 11.6,
+   "experimentation": 12.9
+  },
+  "offered": true
+ },
+ "resort-2010": {
+  "key": "resort-2010",
+  "label": "Resort 2010",
+  "season": "resort",
+  "year": 2010,
+  "n_shows": 68,
+  "n_houses": 68,
+  "groups": {
+   "pre-collections": 68
+  },
+  "theme_count": {
+   "romance": 4,
+   "craft": 21,
+   "tailoring": 21,
+   "real-life dressing": 11,
+   "heritage": 3,
+   "experimentation": 5
+  },
+  "theme_share": {
+   "romance": 5.9,
+   "craft": 30.9,
+   "tailoring": 30.9,
+   "real-life dressing": 16.2,
+   "heritage": 4.4,
+   "experimentation": 7.4
+  },
+  "offered": true
+ },
+ "fall-2010": {
+  "key": "fall-2010",
+  "label": "Fall 2010",
+  "season": "fall",
+  "year": 2010,
+  "n_shows": 162,
+  "n_houses": 157,
+  "groups": {
+   "ready-to-wear": 154,
+   "couture": 7,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 27,
+   "craft": 62,
+   "tailoring": 71,
+   "real-life dressing": 43,
+   "heritage": 16,
+   "experimentation": 25
+  },
+  "theme_share": {
+   "romance": 16.7,
+   "craft": 38.3,
+   "tailoring": 43.8,
+   "real-life dressing": 26.5,
+   "heritage": 9.9,
+   "experimentation": 15.4
+  },
+  "offered": true
+ },
+ "pre-fall-2010": {
+  "key": "pre-fall-2010",
+  "label": "Pre-Fall 2010",
+  "season": "pre-fall",
+  "year": 2010,
+  "n_shows": 48,
+  "n_houses": 48,
+  "groups": {
+   "pre-collections": 48
+  },
+  "theme_count": {
+   "romance": 5,
+   "craft": 9,
+   "tailoring": 18,
+   "real-life dressing": 17,
+   "heritage": 4,
+   "experimentation": 5
+  },
+  "theme_share": {
+   "romance": 10.4,
+   "craft": 18.8,
+   "tailoring": 37.5,
+   "real-life dressing": 35.4,
+   "heritage": 8.3,
+   "experimentation": 10.4
+  },
+  "offered": false
+ },
+ "spring-2011": {
+  "key": "spring-2011",
+  "label": "Spring 2011",
+  "season": "spring",
+  "year": 2011,
+  "n_shows": 226,
+  "n_houses": 177,
+  "groups": {
+   "ready-to-wear": 166,
+   "menswear": 53,
+   "couture": 7
+  },
+  "theme_count": {
+   "romance": 39,
+   "craft": 73,
+   "tailoring": 73,
+   "real-life dressing": 42,
+   "heritage": 36,
+   "experimentation": 25
+  },
+  "theme_share": {
+   "romance": 17.3,
+   "craft": 32.3,
+   "tailoring": 32.3,
+   "real-life dressing": 18.6,
+   "heritage": 15.9,
+   "experimentation": 11.1
+  },
+  "offered": true
+ },
+ "resort-2011": {
+  "key": "resort-2011",
+  "label": "Resort 2011",
+  "season": "resort",
+  "year": 2011,
+  "n_shows": 82,
+  "n_houses": 82,
+  "groups": {
+   "pre-collections": 82
+  },
+  "theme_count": {
+   "romance": 8,
+   "craft": 20,
+   "tailoring": 24,
+   "real-life dressing": 19,
+   "heritage": 9,
+   "experimentation": 8
+  },
+  "theme_share": {
+   "romance": 9.8,
+   "craft": 24.4,
+   "tailoring": 29.3,
+   "real-life dressing": 23.2,
+   "heritage": 11.0,
+   "experimentation": 9.8
+  },
+  "offered": true
+ },
+ "fall-2011": {
+  "key": "fall-2011",
+  "label": "Fall 2011",
+  "season": "fall",
+  "year": 2011,
+  "n_shows": 243,
+  "n_houses": 184,
+  "groups": {
+   "ready-to-wear": 174,
+   "menswear": 61,
+   "couture": 8
+  },
+  "theme_count": {
+   "romance": 40,
+   "craft": 72,
+   "tailoring": 104,
+   "real-life dressing": 50,
+   "heritage": 47,
+   "experimentation": 32
+  },
+  "theme_share": {
+   "romance": 16.5,
+   "craft": 29.6,
+   "tailoring": 42.8,
+   "real-life dressing": 20.6,
+   "heritage": 19.3,
+   "experimentation": 13.2
+  },
+  "offered": true
+ },
+ "pre-fall-2011": {
+  "key": "pre-fall-2011",
+  "label": "Pre-Fall 2011",
+  "season": "pre-fall",
+  "year": 2011,
+  "n_shows": 66,
+  "n_houses": 66,
+  "groups": {
+   "pre-collections": 66
+  },
+  "theme_count": {
+   "romance": 9,
+   "craft": 12,
+   "tailoring": 28,
+   "real-life dressing": 12,
+   "heritage": 7,
+   "experimentation": 3
+  },
+  "theme_share": {
+   "romance": 13.6,
+   "craft": 18.2,
+   "tailoring": 42.4,
+   "real-life dressing": 18.2,
+   "heritage": 10.6,
+   "experimentation": 4.5
+  },
+  "offered": true
+ },
+ "spring-2012": {
+  "key": "spring-2012",
+  "label": "Spring 2012",
+  "season": "spring",
+  "year": 2012,
+  "n_shows": 256,
+  "n_houses": 187,
+  "groups": {
+   "ready-to-wear": 178,
+   "menswear": 70,
+   "couture": 8
+  },
+  "theme_count": {
+   "romance": 44,
+   "craft": 76,
+   "tailoring": 97,
+   "real-life dressing": 47,
+   "heritage": 44,
+   "experimentation": 28
+  },
+  "theme_share": {
+   "romance": 17.2,
+   "craft": 29.7,
+   "tailoring": 37.9,
+   "real-life dressing": 18.4,
+   "heritage": 17.2,
+   "experimentation": 10.9
+  },
+  "offered": true
+ },
+ "resort-2012": {
+  "key": "resort-2012",
+  "label": "Resort 2012",
+  "season": "resort",
+  "year": 2012,
+  "n_shows": 100,
+  "n_houses": 100,
+  "groups": {
+   "pre-collections": 100
+  },
+  "theme_count": {
+   "romance": 8,
+   "craft": 26,
+   "tailoring": 34,
+   "real-life dressing": 21,
+   "heritage": 7,
+   "experimentation": 3
+  },
+  "theme_share": {
+   "romance": 8.0,
+   "craft": 26.0,
+   "tailoring": 34.0,
+   "real-life dressing": 21.0,
+   "heritage": 7.0,
+   "experimentation": 3.0
+  },
+  "offered": true
+ },
+ "fall-2012": {
+  "key": "fall-2012",
+  "label": "Fall 2012",
+  "season": "fall",
+  "year": 2012,
+  "n_shows": 266,
+  "n_houses": 195,
+  "groups": {
+   "ready-to-wear": 184,
+   "menswear": 74,
+   "couture": 8
+  },
+  "theme_count": {
+   "romance": 45,
+   "craft": 91,
+   "tailoring": 124,
+   "real-life dressing": 52,
+   "heritage": 51,
+   "experimentation": 32
+  },
+  "theme_share": {
+   "romance": 16.9,
+   "craft": 34.2,
+   "tailoring": 46.6,
+   "real-life dressing": 19.5,
+   "heritage": 19.2,
+   "experimentation": 12.0
+  },
+  "offered": true
+ },
+ "pre-fall-2012": {
+  "key": "pre-fall-2012",
+  "label": "Pre-Fall 2012",
+  "season": "pre-fall",
+  "year": 2012,
+  "n_shows": 82,
+  "n_houses": 82,
+  "groups": {
+   "pre-collections": 82
+  },
+  "theme_count": {
+   "romance": 9,
+   "craft": 24,
+   "tailoring": 43,
+   "real-life dressing": 16,
+   "heritage": 10,
+   "experimentation": 8
+  },
+  "theme_share": {
+   "romance": 11.0,
+   "craft": 29.3,
+   "tailoring": 52.4,
+   "real-life dressing": 19.5,
+   "heritage": 12.2,
+   "experimentation": 9.8
+  },
+  "offered": true
+ },
+ "spring-2013": {
+  "key": "spring-2013",
+  "label": "Spring 2013",
+  "season": "spring",
+  "year": 2013,
+  "n_shows": 286,
+  "n_houses": 219,
+  "groups": {
+   "ready-to-wear": 206,
+   "menswear": 73,
+   "couture": 7
+  },
+  "theme_count": {
+   "romance": 44,
+   "craft": 97,
+   "tailoring": 110,
+   "real-life dressing": 50,
+   "heritage": 63,
+   "experimentation": 31
+  },
+  "theme_share": {
+   "romance": 15.4,
+   "craft": 33.9,
+   "tailoring": 38.5,
+   "real-life dressing": 17.5,
+   "heritage": 22.0,
+   "experimentation": 10.8
+  },
+  "offered": true
+ },
+ "resort-2013": {
+  "key": "resort-2013",
+  "label": "Resort 2013",
+  "season": "resort",
+  "year": 2013,
+  "n_shows": 110,
+  "n_houses": 110,
+  "groups": {
+   "pre-collections": 110
+  },
+  "theme_count": {
+   "romance": 14,
+   "craft": 31,
+   "tailoring": 43,
+   "real-life dressing": 32,
+   "heritage": 4,
+   "experimentation": 6
+  },
+  "theme_share": {
+   "romance": 12.7,
+   "craft": 28.2,
+   "tailoring": 39.1,
+   "real-life dressing": 29.1,
+   "heritage": 3.6,
+   "experimentation": 5.5
+  },
+  "offered": true
+ },
+ "fall-2013": {
+  "key": "fall-2013",
+  "label": "Fall 2013",
+  "season": "fall",
+  "year": 2013,
+  "n_shows": 310,
+  "n_houses": 232,
+  "groups": {
+   "ready-to-wear": 218,
+   "menswear": 81,
+   "couture": 11
+  },
+  "theme_count": {
+   "romance": 50,
+   "craft": 96,
+   "tailoring": 137,
+   "real-life dressing": 60,
+   "heritage": 45,
+   "experimentation": 31
+  },
+  "theme_share": {
+   "romance": 16.1,
+   "craft": 31.0,
+   "tailoring": 44.2,
+   "real-life dressing": 19.4,
+   "heritage": 14.5,
+   "experimentation": 10.0
+  },
+  "offered": true
+ },
+ "pre-fall-2013": {
+  "key": "pre-fall-2013",
+  "label": "Pre-Fall 2013",
+  "season": "pre-fall",
+  "year": 2013,
+  "n_shows": 94,
+  "n_houses": 94,
+  "groups": {
+   "pre-collections": 94
+  },
+  "theme_count": {
+   "romance": 12,
+   "craft": 31,
+   "tailoring": 36,
+   "real-life dressing": 32,
+   "heritage": 14,
+   "experimentation": 4
+  },
+  "theme_share": {
+   "romance": 12.8,
+   "craft": 33.0,
+   "tailoring": 38.3,
+   "real-life dressing": 34.0,
+   "heritage": 14.9,
+   "experimentation": 4.3
+  },
+  "offered": true
+ },
+ "spring-2014": {
+  "key": "spring-2014",
+  "label": "Spring 2014",
+  "season": "spring",
+  "year": 2014,
+  "n_shows": 304,
+  "n_houses": 232,
+  "groups": {
+   "ready-to-wear": 213,
+   "menswear": 80,
+   "couture": 11
+  },
+  "theme_count": {
+   "romance": 55,
+   "craft": 103,
+   "tailoring": 112,
+   "real-life dressing": 64,
+   "heritage": 43,
+   "experimentation": 36
+  },
+  "theme_share": {
+   "romance": 18.1,
+   "craft": 33.9,
+   "tailoring": 36.8,
+   "real-life dressing": 21.1,
+   "heritage": 14.1,
+   "experimentation": 11.8
+  },
+  "offered": true
+ },
+ "resort-2014": {
+  "key": "resort-2014",
+  "label": "Resort 2014",
+  "season": "resort",
+  "year": 2014,
+  "n_shows": 129,
+  "n_houses": 129,
+  "groups": {
+   "pre-collections": 129
+  },
+  "theme_count": {
+   "romance": 28,
+   "craft": 48,
+   "tailoring": 43,
+   "real-life dressing": 34,
+   "heritage": 23,
+   "experimentation": 14
+  },
+  "theme_share": {
+   "romance": 21.7,
+   "craft": 37.2,
+   "tailoring": 33.3,
+   "real-life dressing": 26.4,
+   "heritage": 17.8,
+   "experimentation": 10.9
+  },
+  "offered": true
+ },
+ "fall-2014": {
+  "key": "fall-2014",
+  "label": "Fall 2014",
+  "season": "fall",
+  "year": 2014,
+  "n_shows": 306,
+  "n_houses": 232,
+  "groups": {
+   "ready-to-wear": 215,
+   "menswear": 80,
+   "couture": 11
+  },
+  "theme_count": {
+   "romance": 44,
+   "craft": 108,
+   "tailoring": 145,
+   "real-life dressing": 73,
+   "heritage": 49,
+   "experimentation": 49
+  },
+  "theme_share": {
+   "romance": 14.4,
+   "craft": 35.3,
+   "tailoring": 47.4,
+   "real-life dressing": 23.9,
+   "heritage": 16.0,
+   "experimentation": 16.0
+  },
+  "offered": true
+ },
+ "pre-fall-2014": {
+  "key": "pre-fall-2014",
+  "label": "Pre-Fall 2014",
+  "season": "pre-fall",
+  "year": 2014,
+  "n_shows": 108,
+  "n_houses": 108,
+  "groups": {
+   "pre-collections": 108
+  },
+  "theme_count": {
+   "romance": 12,
+   "craft": 34,
+   "tailoring": 49,
+   "real-life dressing": 21,
+   "heritage": 15,
+   "experimentation": 14
+  },
+  "theme_share": {
+   "romance": 11.1,
+   "craft": 31.5,
+   "tailoring": 45.4,
+   "real-life dressing": 19.4,
+   "heritage": 13.9,
+   "experimentation": 13.0
+  },
+  "offered": true
+ },
+ "spring-2015": {
+  "key": "spring-2015",
+  "label": "Spring 2015",
+  "season": "spring",
+  "year": 2015,
+  "n_shows": 327,
+  "n_houses": 253,
+  "groups": {
+   "ready-to-wear": 232,
+   "menswear": 85,
+   "couture": 10
+  },
+  "theme_count": {
+   "romance": 61,
+   "craft": 130,
+   "tailoring": 140,
+   "real-life dressing": 84,
+   "heritage": 45,
+   "experimentation": 59
+  },
+  "theme_share": {
+   "romance": 18.7,
+   "craft": 39.8,
+   "tailoring": 42.8,
+   "real-life dressing": 25.7,
+   "heritage": 13.8,
+   "experimentation": 18.0
+  },
+  "offered": true
+ },
+ "resort-2015": {
+  "key": "resort-2015",
+  "label": "Resort 2015",
+  "season": "resort",
+  "year": 2015,
+  "n_shows": 135,
+  "n_houses": 135,
+  "groups": {
+   "pre-collections": 135
+  },
+  "theme_count": {
+   "romance": 19,
+   "craft": 54,
+   "tailoring": 51,
+   "real-life dressing": 51,
+   "heritage": 23,
+   "experimentation": 12
+  },
+  "theme_share": {
+   "romance": 14.1,
+   "craft": 40.0,
+   "tailoring": 37.8,
+   "real-life dressing": 37.8,
+   "heritage": 17.0,
+   "experimentation": 8.9
+  },
+  "offered": true
+ },
+ "fall-2015": {
+  "key": "fall-2015",
+  "label": "Fall 2015",
+  "season": "fall",
+  "year": 2015,
+  "n_shows": 338,
+  "n_houses": 257,
+  "groups": {
+   "ready-to-wear": 236,
+   "menswear": 91,
+   "couture": 11
+  },
+  "theme_count": {
+   "romance": 54,
+   "craft": 111,
+   "tailoring": 159,
+   "real-life dressing": 94,
+   "heritage": 47,
+   "experimentation": 48
+  },
+  "theme_share": {
+   "romance": 16.0,
+   "craft": 32.8,
+   "tailoring": 47.0,
+   "real-life dressing": 27.8,
+   "heritage": 13.9,
+   "experimentation": 14.2
+  },
+  "offered": true
+ },
+ "pre-fall-2015": {
+  "key": "pre-fall-2015",
+  "label": "Pre-Fall 2015",
+  "season": "pre-fall",
+  "year": 2015,
+  "n_shows": 117,
+  "n_houses": 117,
+  "groups": {
+   "pre-collections": 117
+  },
+  "theme_count": {
+   "romance": 22,
+   "craft": 44,
+   "tailoring": 59,
+   "real-life dressing": 37,
+   "heritage": 13,
+   "experimentation": 9
+  },
+  "theme_share": {
+   "romance": 18.8,
+   "craft": 37.6,
+   "tailoring": 50.4,
+   "real-life dressing": 31.6,
+   "heritage": 11.1,
+   "experimentation": 7.7
+  },
+  "offered": true
+ },
+ "spring-2016": {
+  "key": "spring-2016",
+  "label": "Spring 2016",
+  "season": "spring",
+  "year": 2016,
+  "n_shows": 337,
+  "n_houses": 259,
+  "groups": {
+   "ready-to-wear": 238,
+   "menswear": 89,
+   "couture": 10
+  },
+  "theme_count": {
+   "romance": 66,
+   "craft": 129,
+   "tailoring": 145,
+   "real-life dressing": 106,
+   "heritage": 69,
+   "experimentation": 53
+  },
+  "theme_share": {
+   "romance": 19.6,
+   "craft": 38.3,
+   "tailoring": 43.0,
+   "real-life dressing": 31.5,
+   "heritage": 20.5,
+   "experimentation": 15.7
+  },
+  "offered": true
+ },
+ "resort-2016": {
+  "key": "resort-2016",
+  "label": "Resort 2016",
+  "season": "resort",
+  "year": 2016,
+  "n_shows": 145,
+  "n_houses": 145,
+  "groups": {
+   "pre-collections": 145
+  },
+  "theme_count": {
+   "romance": 35,
+   "craft": 53,
+   "tailoring": 47,
+   "real-life dressing": 44,
+   "heritage": 20,
+   "experimentation": 17
+  },
+  "theme_share": {
+   "romance": 24.1,
+   "craft": 36.6,
+   "tailoring": 32.4,
+   "real-life dressing": 30.3,
+   "heritage": 13.8,
+   "experimentation": 11.7
+  },
+  "offered": true
+ },
+ "fall-2016": {
+  "key": "fall-2016",
+  "label": "Fall 2016",
+  "season": "fall",
+  "year": 2016,
+  "n_shows": 342,
+  "n_houses": 264,
+  "groups": {
+   "ready-to-wear": 243,
+   "menswear": 86,
+   "couture": 13
+  },
+  "theme_count": {
+   "romance": 68,
+   "craft": 116,
+   "tailoring": 172,
+   "real-life dressing": 98,
+   "heritage": 57,
+   "experimentation": 66
+  },
+  "theme_share": {
+   "romance": 19.9,
+   "craft": 33.9,
+   "tailoring": 50.3,
+   "real-life dressing": 28.7,
+   "heritage": 16.7,
+   "experimentation": 19.3
+  },
+  "offered": true
+ },
+ "pre-fall-2016": {
+  "key": "pre-fall-2016",
+  "label": "Pre-Fall 2016",
+  "season": "pre-fall",
+  "year": 2016,
+  "n_shows": 128,
+  "n_houses": 128,
+  "groups": {
+   "pre-collections": 128
+  },
+  "theme_count": {
+   "romance": 27,
+   "craft": 49,
+   "tailoring": 57,
+   "real-life dressing": 56,
+   "heritage": 24,
+   "experimentation": 12
+  },
+  "theme_share": {
+   "romance": 21.1,
+   "craft": 38.3,
+   "tailoring": 44.5,
+   "real-life dressing": 43.8,
+   "heritage": 18.8,
+   "experimentation": 9.4
+  },
+  "offered": true
+ },
+ "spring-2017": {
+  "key": "spring-2017",
+  "label": "Spring 2017",
+  "season": "spring",
+  "year": 2017,
+  "n_shows": 325,
+  "n_houses": 254,
+  "groups": {
+   "ready-to-wear": 233,
+   "menswear": 81,
+   "couture": 11
+  },
+  "theme_count": {
+   "romance": 67,
+   "craft": 129,
+   "tailoring": 142,
+   "real-life dressing": 99,
+   "heritage": 56,
+   "experimentation": 53
+  },
+  "theme_share": {
+   "romance": 20.6,
+   "craft": 39.7,
+   "tailoring": 43.7,
+   "real-life dressing": 30.5,
+   "heritage": 17.2,
+   "experimentation": 16.3
+  },
+  "offered": true
+ },
+ "resort-2017": {
+  "key": "resort-2017",
+  "label": "Resort 2017",
+  "season": "resort",
+  "year": 2017,
+  "n_shows": 143,
+  "n_houses": 143,
+  "groups": {
+   "pre-collections": 143
+  },
+  "theme_count": {
+   "romance": 39,
+   "craft": 61,
+   "tailoring": 56,
+   "real-life dressing": 55,
+   "heritage": 25,
+   "experimentation": 20
+  },
+  "theme_share": {
+   "romance": 27.3,
+   "craft": 42.7,
+   "tailoring": 39.2,
+   "real-life dressing": 38.5,
+   "heritage": 17.5,
+   "experimentation": 14.0
+  },
+  "offered": true
+ },
+ "fall-2017": {
+  "key": "fall-2017",
+  "label": "Fall 2017",
+  "season": "fall",
+  "year": 2017,
+  "n_shows": 320,
+  "n_houses": 255,
+  "groups": {
+   "ready-to-wear": 228,
+   "menswear": 80,
+   "couture": 12
+  },
+  "theme_count": {
+   "romance": 57,
+   "craft": 131,
+   "tailoring": 143,
+   "real-life dressing": 101,
+   "heritage": 58,
+   "experimentation": 47
+  },
+  "theme_share": {
+   "romance": 17.8,
+   "craft": 40.9,
+   "tailoring": 44.7,
+   "real-life dressing": 31.6,
+   "heritage": 18.1,
+   "experimentation": 14.7
+  },
+  "offered": true
+ },
+ "pre-fall-2017": {
+  "key": "pre-fall-2017",
+  "label": "Pre-Fall 2017",
+  "season": "pre-fall",
+  "year": 2017,
+  "n_shows": 115,
+  "n_houses": 115,
+  "groups": {
+   "pre-collections": 115
+  },
+  "theme_count": {
+   "romance": 26,
+   "craft": 57,
+   "tailoring": 56,
+   "real-life dressing": 47,
+   "heritage": 30,
+   "experimentation": 24
+  },
+  "theme_share": {
+   "romance": 22.6,
+   "craft": 49.6,
+   "tailoring": 48.7,
+   "real-life dressing": 40.9,
+   "heritage": 26.1,
+   "experimentation": 20.9
+  },
+  "offered": true
+ },
+ "spring-2018": {
+  "key": "spring-2018",
+  "label": "Spring 2018",
+  "season": "spring",
+  "year": 2018,
+  "n_shows": 329,
+  "n_houses": 269,
+  "groups": {
+   "ready-to-wear": 232,
+   "menswear": 84,
+   "couture": 13
+  },
+  "theme_count": {
+   "romance": 70,
+   "craft": 128,
+   "tailoring": 163,
+   "real-life dressing": 98,
+   "heritage": 73,
+   "experimentation": 59
+  },
+  "theme_share": {
+   "romance": 21.3,
+   "craft": 38.9,
+   "tailoring": 49.5,
+   "real-life dressing": 29.8,
+   "heritage": 22.2,
+   "experimentation": 17.9
+  },
+  "offered": true
+ },
+ "resort-2018": {
+  "key": "resort-2018",
+  "label": "Resort 2018",
+  "season": "resort",
+  "year": 2018,
+  "n_shows": 2,
+  "n_houses": 2,
+  "groups": {
+   "pre-collections": 2
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 0,
+   "tailoring": 1,
+   "real-life dressing": 0,
+   "heritage": 0,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 50.0,
+   "craft": 0.0,
+   "tailoring": 50.0,
+   "real-life dressing": 0.0,
+   "heritage": 0.0,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "fall-2018": {
+  "key": "fall-2018",
+  "label": "Fall 2018",
+  "season": "fall",
+  "year": 2018,
+  "n_shows": 343,
+  "n_houses": 275,
+  "groups": {
+   "ready-to-wear": 241,
+   "menswear": 90,
+   "couture": 12
+  },
+  "theme_count": {
+   "romance": 73,
+   "craft": 119,
+   "tailoring": 184,
+   "real-life dressing": 96,
+   "heritage": 82,
+   "experimentation": 65
+  },
+  "theme_share": {
+   "romance": 21.3,
+   "craft": 34.7,
+   "tailoring": 53.6,
+   "real-life dressing": 28.0,
+   "heritage": 23.9,
+   "experimentation": 19.0
+  },
+  "offered": true
+ },
+ "spring-2019": {
+  "key": "spring-2019",
+  "label": "Spring 2019",
+  "season": "spring",
+  "year": 2019,
+  "n_shows": 339,
+  "n_houses": 272,
+  "groups": {
+   "ready-to-wear": 238,
+   "menswear": 87,
+   "couture": 14
+  },
+  "theme_count": {
+   "romance": 72,
+   "craft": 118,
+   "tailoring": 155,
+   "real-life dressing": 101,
+   "heritage": 69,
+   "experimentation": 51
+  },
+  "theme_share": {
+   "romance": 21.2,
+   "craft": 34.8,
+   "tailoring": 45.7,
+   "real-life dressing": 29.8,
+   "heritage": 20.4,
+   "experimentation": 15.0
+  },
+  "offered": true
+ },
+ "resort-2019": {
+  "key": "resort-2019",
+  "label": "Resort 2019",
+  "season": "resort",
+  "year": 2019,
+  "n_shows": 134,
+  "n_houses": 134,
+  "groups": {
+   "pre-collections": 134
+  },
+  "theme_count": {
+   "romance": 39,
+   "craft": 53,
+   "tailoring": 74,
+   "real-life dressing": 51,
+   "heritage": 24,
+   "experimentation": 19
+  },
+  "theme_share": {
+   "romance": 29.1,
+   "craft": 39.6,
+   "tailoring": 55.2,
+   "real-life dressing": 38.1,
+   "heritage": 17.9,
+   "experimentation": 14.2
+  },
+  "offered": true
+ },
+ "fall-2019": {
+  "key": "fall-2019",
+  "label": "Fall 2019",
+  "season": "fall",
+  "year": 2019,
+  "n_shows": 334,
+  "n_houses": 264,
+  "groups": {
+   "ready-to-wear": 232,
+   "menswear": 88,
+   "couture": 14
+  },
+  "theme_count": {
+   "romance": 74,
+   "craft": 127,
+   "tailoring": 184,
+   "real-life dressing": 91,
+   "heritage": 70,
+   "experimentation": 59
+  },
+  "theme_share": {
+   "romance": 22.2,
+   "craft": 38.0,
+   "tailoring": 55.1,
+   "real-life dressing": 27.2,
+   "heritage": 21.0,
+   "experimentation": 17.7
+  },
+  "offered": true
+ },
+ "pre-fall-2019": {
+  "key": "pre-fall-2019",
+  "label": "Pre-Fall 2019",
+  "season": "pre-fall",
+  "year": 2019,
+  "n_shows": 115,
+  "n_houses": 115,
+  "groups": {
+   "pre-collections": 115
+  },
+  "theme_count": {
+   "romance": 29,
+   "craft": 46,
+   "tailoring": 68,
+   "real-life dressing": 47,
+   "heritage": 24,
+   "experimentation": 17
+  },
+  "theme_share": {
+   "romance": 25.2,
+   "craft": 40.0,
+   "tailoring": 59.1,
+   "real-life dressing": 40.9,
+   "heritage": 20.9,
+   "experimentation": 14.8
+  },
+  "offered": true
+ },
+ "spring-2020": {
+  "key": "spring-2020",
+  "label": "Spring 2020",
+  "season": "spring",
+  "year": 2020,
+  "n_shows": 333,
+  "n_houses": 264,
+  "groups": {
+   "ready-to-wear": 228,
+   "menswear": 92,
+   "couture": 13
+  },
+  "theme_count": {
+   "romance": 71,
+   "craft": 139,
+   "tailoring": 179,
+   "real-life dressing": 110,
+   "heritage": 74,
+   "experimentation": 64
+  },
+  "theme_share": {
+   "romance": 21.3,
+   "craft": 41.7,
+   "tailoring": 53.8,
+   "real-life dressing": 33.0,
+   "heritage": 22.2,
+   "experimentation": 19.2
+  },
+  "offered": true
+ },
+ "resort-2020": {
+  "key": "resort-2020",
+  "label": "Resort 2020",
+  "season": "resort",
+  "year": 2020,
+  "n_shows": 126,
+  "n_houses": 126,
+  "groups": {
+   "pre-collections": 126
+  },
+  "theme_count": {
+   "romance": 25,
+   "craft": 51,
+   "tailoring": 70,
+   "real-life dressing": 53,
+   "heritage": 31,
+   "experimentation": 19
+  },
+  "theme_share": {
+   "romance": 19.8,
+   "craft": 40.5,
+   "tailoring": 55.6,
+   "real-life dressing": 42.1,
+   "heritage": 24.6,
+   "experimentation": 15.1
+  },
+  "offered": true
+ },
+ "fall-2020": {
+  "key": "fall-2020",
+  "label": "Fall 2020",
+  "season": "fall",
+  "year": 2020,
+  "n_shows": 309,
+  "n_houses": 248,
+  "groups": {
+   "ready-to-wear": 206,
+   "menswear": 92,
+   "couture": 11
+  },
+  "theme_count": {
+   "romance": 58,
+   "craft": 122,
+   "tailoring": 171,
+   "real-life dressing": 93,
+   "heritage": 75,
+   "experimentation": 60
+  },
+  "theme_share": {
+   "romance": 18.8,
+   "craft": 39.5,
+   "tailoring": 55.3,
+   "real-life dressing": 30.1,
+   "heritage": 24.3,
+   "experimentation": 19.4
+  },
+  "offered": true
+ },
+ "pre-fall-2020": {
+  "key": "pre-fall-2020",
+  "label": "Pre-Fall 2020",
+  "season": "pre-fall",
+  "year": 2020,
+  "n_shows": 6,
+  "n_houses": 6,
+  "groups": {
+   "menswear": 6
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 4,
+   "tailoring": 6,
+   "real-life dressing": 3,
+   "heritage": 3,
+   "experimentation": 4
+  },
+  "theme_share": {
+   "romance": 16.7,
+   "craft": 66.7,
+   "tailoring": 100.0,
+   "real-life dressing": 50.0,
+   "heritage": 50.0,
+   "experimentation": 66.7
+  },
+  "offered": false
+ },
+ "spring-2021": {
+  "key": "spring-2021",
+  "label": "Spring 2021",
+  "season": "spring",
+  "year": 2021,
+  "n_shows": 256,
+  "n_houses": 203,
+  "groups": {
+   "ready-to-wear": 173,
+   "menswear": 71,
+   "couture": 12
+  },
+  "theme_count": {
+   "romance": 52,
+   "craft": 96,
+   "tailoring": 114,
+   "real-life dressing": 96,
+   "heritage": 73,
+   "experimentation": 46
+  },
+  "theme_share": {
+   "romance": 20.3,
+   "craft": 37.5,
+   "tailoring": 44.5,
+   "real-life dressing": 37.5,
+   "heritage": 28.5,
+   "experimentation": 18.0
+  },
+  "offered": true
+ },
+ "resort-2021": {
+  "key": "resort-2021",
+  "label": "Resort 2021",
+  "season": "resort",
+  "year": 2021,
+  "n_shows": 5,
+  "n_houses": 5,
+  "groups": {
+   "menswear": 5
+  },
+  "theme_count": {
+   "romance": 1,
+   "craft": 3,
+   "tailoring": 4,
+   "real-life dressing": 1,
+   "heritage": 0,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 20.0,
+   "craft": 60.0,
+   "tailoring": 80.0,
+   "real-life dressing": 20.0,
+   "heritage": 0.0,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "fall-2021": {
+  "key": "fall-2021",
+  "label": "Fall 2021",
+  "season": "fall",
+  "year": 2021,
+  "n_shows": 257,
+  "n_houses": 198,
+  "groups": {
+   "ready-to-wear": 172,
+   "menswear": 71,
+   "couture": 14
+  },
+  "theme_count": {
+   "romance": 68,
+   "craft": 90,
+   "tailoring": 138,
+   "real-life dressing": 105,
+   "heritage": 62,
+   "experimentation": 59
+  },
+  "theme_share": {
+   "romance": 26.5,
+   "craft": 35.0,
+   "tailoring": 53.7,
+   "real-life dressing": 40.9,
+   "heritage": 24.1,
+   "experimentation": 23.0
+  },
+  "offered": true
+ },
+ "pre-fall-2021": {
+  "key": "pre-fall-2021",
+  "label": "Pre-Fall 2021",
+  "season": "pre-fall",
+  "year": 2021,
+  "n_shows": 76,
+  "n_houses": 69,
+  "groups": {
+   "pre-collections": 68,
+   "menswear": 8
+  },
+  "theme_count": {
+   "romance": 26,
+   "craft": 29,
+   "tailoring": 42,
+   "real-life dressing": 45,
+   "heritage": 14,
+   "experimentation": 17
+  },
+  "theme_share": {
+   "romance": 34.2,
+   "craft": 38.2,
+   "tailoring": 55.3,
+   "real-life dressing": 59.2,
+   "heritage": 18.4,
+   "experimentation": 22.4
+  },
+  "offered": true
+ },
+ "spring-2022": {
+  "key": "spring-2022",
+  "label": "Spring 2022",
+  "season": "spring",
+  "year": 2022,
+  "n_shows": 254,
+  "n_houses": 204,
+  "groups": {
+   "ready-to-wear": 177,
+   "menswear": 65,
+   "couture": 12
+  },
+  "theme_count": {
+   "romance": 46,
+   "craft": 106,
+   "tailoring": 130,
+   "real-life dressing": 89,
+   "heritage": 50,
+   "experimentation": 57
+  },
+  "theme_share": {
+   "romance": 18.1,
+   "craft": 41.7,
+   "tailoring": 51.2,
+   "real-life dressing": 35.0,
+   "heritage": 19.7,
+   "experimentation": 22.4
+  },
+  "offered": true
+ },
+ "resort-2022": {
+  "key": "resort-2022",
+  "label": "Resort 2022",
+  "season": "resort",
+  "year": 2022,
+  "n_shows": 93,
+  "n_houses": 89,
+  "groups": {
+   "pre-collections": 89,
+   "menswear": 4
+  },
+  "theme_count": {
+   "romance": 17,
+   "craft": 37,
+   "tailoring": 45,
+   "real-life dressing": 37,
+   "heritage": 17,
+   "experimentation": 14
+  },
+  "theme_share": {
+   "romance": 18.3,
+   "craft": 39.8,
+   "tailoring": 48.4,
+   "real-life dressing": 39.8,
+   "heritage": 18.3,
+   "experimentation": 15.1
+  },
+  "offered": true
+ },
+ "fall-2022": {
+  "key": "fall-2022",
+  "label": "Fall 2022",
+  "season": "fall",
+  "year": 2022,
+  "n_shows": 251,
+  "n_houses": 206,
+  "groups": {
+   "ready-to-wear": 178,
+   "menswear": 61,
+   "couture": 12
+  },
+  "theme_count": {
+   "romance": 46,
+   "craft": 99,
+   "tailoring": 144,
+   "real-life dressing": 88,
+   "heritage": 58,
+   "experimentation": 60
+  },
+  "theme_share": {
+   "romance": 18.3,
+   "craft": 39.4,
+   "tailoring": 57.4,
+   "real-life dressing": 35.1,
+   "heritage": 23.1,
+   "experimentation": 23.9
+  },
+  "offered": true
+ },
+ "pre-fall-2022": {
+  "key": "pre-fall-2022",
+  "label": "Pre-Fall 2022",
+  "season": "pre-fall",
+  "year": 2022,
+  "n_shows": 85,
+  "n_houses": 81,
+  "groups": {
+   "pre-collections": 80,
+   "menswear": 5
+  },
+  "theme_count": {
+   "romance": 16,
+   "craft": 26,
+   "tailoring": 41,
+   "real-life dressing": 40,
+   "heritage": 21,
+   "experimentation": 24
+  },
+  "theme_share": {
+   "romance": 18.8,
+   "craft": 30.6,
+   "tailoring": 48.2,
+   "real-life dressing": 47.1,
+   "heritage": 24.7,
+   "experimentation": 28.2
+  },
+  "offered": true
+ },
+ "spring-2023": {
+  "key": "spring-2023",
+  "label": "Spring 2023",
+  "season": "spring",
+  "year": 2023,
+  "n_shows": 247,
+  "n_houses": 202,
+  "groups": {
+   "ready-to-wear": 173,
+   "menswear": 62,
+   "couture": 12
+  },
+  "theme_count": {
+   "romance": 63,
+   "craft": 102,
+   "tailoring": 135,
+   "real-life dressing": 83,
+   "heritage": 75,
+   "experimentation": 63
+  },
+  "theme_share": {
+   "romance": 25.5,
+   "craft": 41.3,
+   "tailoring": 54.7,
+   "real-life dressing": 33.6,
+   "heritage": 30.4,
+   "experimentation": 25.5
+  },
+  "offered": true
+ },
+ "resort-2023": {
+  "key": "resort-2023",
+  "label": "Resort 2023",
+  "season": "resort",
+  "year": 2023,
+  "n_shows": 102,
+  "n_houses": 96,
+  "groups": {
+   "pre-collections": 96,
+   "menswear": 6
+  },
+  "theme_count": {
+   "romance": 27,
+   "craft": 45,
+   "tailoring": 49,
+   "real-life dressing": 48,
+   "heritage": 27,
+   "experimentation": 16
+  },
+  "theme_share": {
+   "romance": 26.5,
+   "craft": 44.1,
+   "tailoring": 48.0,
+   "real-life dressing": 47.1,
+   "heritage": 26.5,
+   "experimentation": 15.7
+  },
+  "offered": true
+ },
+ "fall-2023": {
+  "key": "fall-2023",
+  "label": "Fall 2023",
+  "season": "fall",
+  "year": 2023,
+  "n_shows": 238,
+  "n_houses": 195,
+  "groups": {
+   "ready-to-wear": 168,
+   "menswear": 58,
+   "couture": 12
+  },
+  "theme_count": {
+   "romance": 49,
+   "craft": 94,
+   "tailoring": 149,
+   "real-life dressing": 82,
+   "heritage": 66,
+   "experimentation": 49
+  },
+  "theme_share": {
+   "romance": 20.6,
+   "craft": 39.5,
+   "tailoring": 62.6,
+   "real-life dressing": 34.5,
+   "heritage": 27.7,
+   "experimentation": 20.6
+  },
+  "offered": true
+ },
+ "pre-fall-2023": {
+  "key": "pre-fall-2023",
+  "label": "Pre-Fall 2023",
+  "season": "pre-fall",
+  "year": 2023,
+  "n_shows": 83,
+  "n_houses": 75,
+  "groups": {
+   "pre-collections": 75,
+   "menswear": 8
+  },
+  "theme_count": {
+   "romance": 10,
+   "craft": 38,
+   "tailoring": 52,
+   "real-life dressing": 34,
+   "heritage": 18,
+   "experimentation": 15
+  },
+  "theme_share": {
+   "romance": 12.0,
+   "craft": 45.8,
+   "tailoring": 62.7,
+   "real-life dressing": 41.0,
+   "heritage": 21.7,
+   "experimentation": 18.1
+  },
+  "offered": true
+ },
+ "spring-2024": {
+  "key": "spring-2024",
+  "label": "Spring 2024",
+  "season": "spring",
+  "year": 2024,
+  "n_shows": 238,
+  "n_houses": 198,
+  "groups": {
+   "ready-to-wear": 170,
+   "menswear": 59,
+   "couture": 9
+  },
+  "theme_count": {
+   "romance": 66,
+   "craft": 101,
+   "tailoring": 133,
+   "real-life dressing": 78,
+   "heritage": 59,
+   "experimentation": 49
+  },
+  "theme_share": {
+   "romance": 27.7,
+   "craft": 42.4,
+   "tailoring": 55.9,
+   "real-life dressing": 32.8,
+   "heritage": 24.8,
+   "experimentation": 20.6
+  },
+  "offered": true
+ },
+ "resort-2024": {
+  "key": "resort-2024",
+  "label": "Resort 2024",
+  "season": "resort",
+  "year": 2024,
+  "n_shows": 102,
+  "n_houses": 94,
+  "groups": {
+   "pre-collections": 94,
+   "menswear": 8
+  },
+  "theme_count": {
+   "romance": 31,
+   "craft": 43,
+   "tailoring": 55,
+   "real-life dressing": 40,
+   "heritage": 24,
+   "experimentation": 18
+  },
+  "theme_share": {
+   "romance": 30.4,
+   "craft": 42.2,
+   "tailoring": 53.9,
+   "real-life dressing": 39.2,
+   "heritage": 23.5,
+   "experimentation": 17.6
+  },
+  "offered": true
+ },
+ "fall-2024": {
+  "key": "fall-2024",
+  "label": "Fall 2024",
+  "season": "fall",
+  "year": 2024,
+  "n_shows": 226,
+  "n_houses": 187,
+  "groups": {
+   "ready-to-wear": 164,
+   "menswear": 52,
+   "couture": 10
+  },
+  "theme_count": {
+   "romance": 57,
+   "craft": 97,
+   "tailoring": 135,
+   "real-life dressing": 76,
+   "heritage": 59,
+   "experimentation": 55
+  },
+  "theme_share": {
+   "romance": 25.2,
+   "craft": 42.9,
+   "tailoring": 59.7,
+   "real-life dressing": 33.6,
+   "heritage": 26.1,
+   "experimentation": 24.3
+  },
+  "offered": true
+ },
+ "pre-fall-2024": {
+  "key": "pre-fall-2024",
+  "label": "Pre-Fall 2024",
+  "season": "pre-fall",
+  "year": 2024,
+  "n_shows": 86,
+  "n_houses": 77,
+  "groups": {
+   "pre-collections": 77,
+   "menswear": 9
+  },
+  "theme_count": {
+   "romance": 21,
+   "craft": 30,
+   "tailoring": 45,
+   "real-life dressing": 37,
+   "heritage": 14,
+   "experimentation": 18
+  },
+  "theme_share": {
+   "romance": 24.4,
+   "craft": 34.9,
+   "tailoring": 52.3,
+   "real-life dressing": 43.0,
+   "heritage": 16.3,
+   "experimentation": 20.9
+  },
+  "offered": true
+ },
+ "spring-2025": {
+  "key": "spring-2025",
+  "label": "Spring 2025",
+  "season": "spring",
+  "year": 2025,
+  "n_shows": 207,
+  "n_houses": 178,
+  "groups": {
+   "ready-to-wear": 153,
+   "menswear": 54
+  },
+  "theme_count": {
+   "romance": 50,
+   "craft": 100,
+   "tailoring": 117,
+   "real-life dressing": 62,
+   "heritage": 50,
+   "experimentation": 50
+  },
+  "theme_share": {
+   "romance": 24.2,
+   "craft": 48.3,
+   "tailoring": 56.5,
+   "real-life dressing": 30.0,
+   "heritage": 24.2,
+   "experimentation": 24.2
+  },
+  "offered": true
+ },
+ "resort-2025": {
+  "key": "resort-2025",
+  "label": "Resort 2025",
+  "season": "resort",
+  "year": 2025,
+  "n_shows": 88,
+  "n_houses": 82,
+  "groups": {
+   "pre-collections": 82,
+   "menswear": 6
+  },
+  "theme_count": {
+   "romance": 21,
+   "craft": 44,
+   "tailoring": 45,
+   "real-life dressing": 42,
+   "heritage": 27,
+   "experimentation": 13
+  },
+  "theme_share": {
+   "romance": 23.9,
+   "craft": 50.0,
+   "tailoring": 51.1,
+   "real-life dressing": 47.7,
+   "heritage": 30.7,
+   "experimentation": 14.8
+  },
+  "offered": true
+ },
+ "fall-2025": {
+  "key": "fall-2025",
+  "label": "Fall 2025",
+  "season": "fall",
+  "year": 2025,
+  "n_shows": 2,
+  "n_houses": 2,
+  "groups": {
+   "ready-to-wear": 1,
+   "menswear": 1
+  },
+  "theme_count": {
+   "romance": 0,
+   "craft": 1,
+   "tailoring": 1,
+   "real-life dressing": 2,
+   "heritage": 1,
+   "experimentation": 0
+  },
+  "theme_share": {
+   "romance": 0.0,
+   "craft": 50.0,
+   "tailoring": 50.0,
+   "real-life dressing": 100.0,
+   "heritage": 50.0,
+   "experimentation": 0.0
+  },
+  "offered": false
+ },
+ "pre-fall-2025": {
+  "key": "pre-fall-2025",
+  "label": "Pre-Fall 2025",
+  "season": "pre-fall",
+  "year": 2025,
+  "n_shows": 33,
+  "n_houses": 32,
+  "groups": {
+   "pre-collections": 31,
+   "menswear": 2
+  },
+  "theme_count": {
+   "romance": 6,
+   "craft": 15,
+   "tailoring": 19,
+   "real-life dressing": 12,
+   "heritage": 13,
+   "experimentation": 8
+  },
+  "theme_share": {
+   "romance": 18.2,
+   "craft": 45.5,
+   "tailoring": 57.6,
+   "real-life dressing": 36.4,
+   "heritage": 39.4,
+   "experimentation": 24.2
+  },
+  "offered": false
+ }
+}

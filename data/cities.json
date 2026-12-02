@@ -1,0 +1,1361 @@
+{
+ "hubs": [
+  {
+   "key": "paris",
+   "name": "Paris",
+   "lat": 48.86,
+   "lon": 2.35,
+   "n_shows": 4975
+  },
+  {
+   "key": "milan",
+   "name": "Milan",
+   "lat": 45.46,
+   "lon": 9.19,
+   "n_shows": 2458
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "lat": 51.51,
+   "lon": -0.13,
+   "n_shows": 1567
+  },
+  {
+   "key": "new-york",
+   "name": "New York",
+   "lat": 40.71,
+   "lon": -74.01,
+   "n_shows": 4454
+  },
+  {
+   "key": "tokyo",
+   "name": "Tokyo",
+   "lat": 35.68,
+   "lon": 139.69,
+   "n_shows": 62
+  },
+  {
+   "key": "copenhagen",
+   "name": "Copenhagen",
+   "lat": 55.68,
+   "lon": 12.57,
+   "n_shows": 25
+  },
+  {
+   "key": "seoul",
+   "name": "Seoul",
+   "lat": 37.57,
+   "lon": 126.98,
+   "n_shows": 12
+  },
+  {
+   "key": "florence",
+   "name": "Florence",
+   "lat": 43.77,
+   "lon": 11.26,
+   "n_shows": 44
+  },
+  {
+   "key": "shanghai",
+   "name": "Shanghai",
+   "lat": 31.23,
+   "lon": 121.47,
+   "n_shows": 30
+  },
+  {
+   "key": "los-angeles",
+   "name": "Los Angeles",
+   "lat": 34.05,
+   "lon": -118.24,
+   "n_shows": 169
+  },
+  {
+   "key": "stockholm",
+   "name": "Stockholm",
+   "lat": 59.33,
+   "lon": 18.07,
+   "n_shows": 33
+  },
+  {
+   "key": "madrid",
+   "name": "Madrid",
+   "lat": 40.42,
+   "lon": -3.7,
+   "n_shows": 29
+  },
+  {
+   "key": "sydney",
+   "name": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21,
+   "n_shows": 79
+  }
+ ],
+ "years": [
+  1988,
+  1991,
+  1992,
+  1993,
+  1994,
+  1995,
+  1996,
+  1997,
+  1998,
+  1999,
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "by_year": {
+  "1988": {
+   "paris": 2,
+   "new-york": 1
+  },
+  "1991": {
+   "milan": 3,
+   "paris": 2,
+   "new-york": 1
+  },
+  "1992": {
+   "paris": 4,
+   "milan": 4
+  },
+  "1993": {
+   "paris": 5,
+   "milan": 4,
+   "new-york": 1,
+   "london": 1
+  },
+  "1994": {
+   "paris": 6,
+   "new-york": 5,
+   "milan": 4,
+   "london": 2
+  },
+  "1995": {
+   "paris": 12,
+   "milan": 4,
+   "new-york": 3,
+   "london": 1
+  },
+  "1996": {
+   "paris": 10,
+   "milan": 5,
+   "new-york": 3,
+   "london": 1
+  },
+  "1997": {
+   "paris": 14,
+   "milan": 4,
+   "new-york": 3
+  },
+  "1998": {
+   "paris": 14,
+   "new-york": 7,
+   "milan": 1
+  },
+  "1999": {
+   "paris": 23,
+   "new-york": 6,
+   "milan": 6
+  },
+  "2000": {
+   "paris": 52,
+   "new-york": 41,
+   "milan": 28,
+   "london": 10,
+   "los-angeles": 2
+  },
+  "2001": {
+   "paris": 59,
+   "new-york": 34,
+   "milan": 30,
+   "london": 14,
+   "los-angeles": 2
+  },
+  "2002": {
+   "paris": 68,
+   "new-york": 32,
+   "milan": 29,
+   "london": 15,
+   "los-angeles": 2
+  },
+  "2003": {
+   "paris": 65,
+   "new-york": 37,
+   "milan": 28,
+   "london": 14,
+   "los-angeles": 2
+  },
+  "2004": {
+   "paris": 70,
+   "new-york": 36,
+   "milan": 28,
+   "london": 11,
+   "los-angeles": 2
+  },
+  "2005": {
+   "paris": 99,
+   "new-york": 51,
+   "milan": 50,
+   "london": 17,
+   "los-angeles": 2
+  },
+  "2006": {
+   "paris": 120,
+   "new-york": 66,
+   "milan": 56,
+   "london": 18,
+   "los-angeles": 4
+  },
+  "2007": {
+   "paris": 130,
+   "new-york": 94,
+   "milan": 63,
+   "london": 22,
+   "los-angeles": 2,
+   "sydney": 1
+  },
+  "2008": {
+   "paris": 158,
+   "new-york": 134,
+   "milan": 80,
+   "london": 26,
+   "los-angeles": 4,
+   "tokyo": 2
+  },
+  "2009": {
+   "paris": 157,
+   "new-york": 148,
+   "milan": 73,
+   "london": 40,
+   "los-angeles": 5,
+   "sydney": 2,
+   "tokyo": 2
+  },
+  "2010": {
+   "new-york": 161,
+   "paris": 143,
+   "milan": 66,
+   "london": 54,
+   "los-angeles": 6,
+   "tokyo": 2,
+   "sydney": 1
+  },
+  "2011": {
+   "paris": 212,
+   "new-york": 209,
+   "milan": 120,
+   "london": 65,
+   "los-angeles": 8,
+   "tokyo": 2
+  },
+  "2012": {
+   "paris": 243,
+   "new-york": 238,
+   "milan": 130,
+   "london": 78,
+   "los-angeles": 8,
+   "florence": 3,
+   "tokyo": 2
+  },
+  "2013": {
+   "paris": 273,
+   "new-york": 269,
+   "milan": 136,
+   "london": 101,
+   "los-angeles": 9,
+   "florence": 4,
+   "sydney": 3,
+   "copenhagen": 1,
+   "tokyo": 1
+  },
+  "2014": {
+   "new-york": 292,
+   "paris": 282,
+   "milan": 145,
+   "london": 105,
+   "los-angeles": 10,
+   "sydney": 4,
+   "florence": 3,
+   "madrid": 2
+  },
+  "2015": {
+   "new-york": 311,
+   "paris": 305,
+   "milan": 162,
+   "london": 110,
+   "los-angeles": 9,
+   "florence": 6,
+   "sydney": 5,
+   "shanghai": 2,
+   "madrid": 2,
+   "seoul": 1,
+   "tokyo": 1
+  },
+  "2016": {
+   "new-york": 318,
+   "paris": 316,
+   "milan": 170,
+   "london": 114,
+   "los-angeles": 14,
+   "florence": 6,
+   "sydney": 5,
+   "madrid": 3,
+   "shanghai": 2,
+   "seoul": 2,
+   "tokyo": 2
+  },
+  "2017": {
+   "paris": 314,
+   "new-york": 298,
+   "milan": 152,
+   "london": 106,
+   "los-angeles": 13,
+   "sydney": 6,
+   "madrid": 4,
+   "florence": 4,
+   "shanghai": 2,
+   "seoul": 2,
+   "tokyo": 2
+  },
+  "2018": {
+   "paris": 232,
+   "new-york": 212,
+   "milan": 112,
+   "london": 84,
+   "los-angeles": 10,
+   "sydney": 6,
+   "tokyo": 5,
+   "shanghai": 4,
+   "madrid": 4,
+   "seoul": 2,
+   "florence": 2,
+   "copenhagen": 1
+  },
+  "2019": {
+   "new-york": 310,
+   "paris": 302,
+   "milan": 150,
+   "london": 111,
+   "los-angeles": 12,
+   "sydney": 10,
+   "tokyo": 5,
+   "shanghai": 5,
+   "madrid": 5,
+   "florence": 4,
+   "seoul": 3,
+   "stockholm": 1,
+   "copenhagen": 1
+  },
+  "2020": {
+   "new-york": 259,
+   "paris": 257,
+   "milan": 122,
+   "london": 93,
+   "los-angeles": 9,
+   "sydney": 7,
+   "stockholm": 6,
+   "tokyo": 5,
+   "shanghai": 5,
+   "florence": 3,
+   "seoul": 2,
+   "copenhagen": 2,
+   "madrid": 2
+  },
+  "2021": {
+   "paris": 217,
+   "new-york": 168,
+   "milan": 100,
+   "london": 73,
+   "tokyo": 8,
+   "los-angeles": 7,
+   "stockholm": 6,
+   "sydney": 5,
+   "shanghai": 3,
+   "madrid": 3,
+   "copenhagen": 2
+  },
+  "2022": {
+   "paris": 239,
+   "new-york": 206,
+   "milan": 115,
+   "london": 82,
+   "los-angeles": 11,
+   "sydney": 8,
+   "tokyo": 7,
+   "stockholm": 5,
+   "copenhagen": 3,
+   "shanghai": 3,
+   "madrid": 1
+  },
+  "2023": {
+   "paris": 236,
+   "new-york": 202,
+   "milan": 114,
+   "london": 79,
+   "los-angeles": 9,
+   "tokyo": 7,
+   "stockholm": 6,
+   "sydney": 5,
+   "copenhagen": 3,
+   "florence": 3,
+   "shanghai": 2,
+   "madrid": 1
+  },
+  "2024": {
+   "paris": 228,
+   "new-york": 198,
+   "milan": 106,
+   "london": 79,
+   "tokyo": 6,
+   "copenhagen": 6,
+   "sydney": 6,
+   "los-angeles": 6,
+   "stockholm": 6,
+   "florence": 4,
+   "shanghai": 2,
+   "madrid": 1
+  },
+  "2025": {
+   "paris": 106,
+   "new-york": 100,
+   "milan": 58,
+   "london": 41,
+   "copenhagen": 6,
+   "sydney": 5,
+   "tokyo": 3,
+   "stockholm": 3,
+   "florence": 2,
+   "los-angeles": 1,
+   "madrid": 1
+  }
+ },
+ "by_season": {
+  "fall-1988": {
+   "paris": 1,
+   "new-york": 1
+  },
+  "fall-1991": {
+   "paris": 1,
+   "new-york": 1,
+   "milan": 1
+  },
+  "fall-1992": {
+   "paris": 1,
+   "milan": 1
+  },
+  "fall-1993": {
+   "paris": 1,
+   "milan": 1,
+   "london": 1
+  },
+  "fall-1994": {
+   "paris": 3,
+   "new-york": 3,
+   "milan": 1,
+   "london": 1
+  },
+  "fall-1995": {
+   "paris": 7,
+   "new-york": 2,
+   "milan": 2,
+   "london": 1
+  },
+  "fall-1996": {
+   "paris": 4,
+   "milan": 3,
+   "new-york": 2,
+   "london": 1
+  },
+  "fall-1997": {
+   "paris": 7,
+   "new-york": 2,
+   "milan": 1
+  },
+  "fall-1998": {
+   "paris": 6,
+   "new-york": 3
+  },
+  "fall-1999": {
+   "paris": 12,
+   "new-york": 3,
+   "milan": 1
+  },
+  "fall-2000": {
+   "paris": 28,
+   "new-york": 20,
+   "milan": 12,
+   "london": 6,
+   "los-angeles": 1
+  },
+  "fall-2001": {
+   "paris": 31,
+   "milan": 16,
+   "new-york": 15,
+   "london": 7,
+   "los-angeles": 1
+  },
+  "fall-2002": {
+   "paris": 35,
+   "new-york": 18,
+   "milan": 14,
+   "london": 7,
+   "los-angeles": 1
+  },
+  "fall-2003": {
+   "paris": 32,
+   "new-york": 19,
+   "milan": 14,
+   "london": 7,
+   "los-angeles": 1
+  },
+  "fall-2004": {
+   "paris": 36,
+   "new-york": 19,
+   "milan": 14,
+   "london": 5,
+   "los-angeles": 1
+  },
+  "fall-2005": {
+   "paris": 54,
+   "milan": 26,
+   "new-york": 25,
+   "london": 8,
+   "los-angeles": 1
+  },
+  "fall-2006": {
+   "paris": 63,
+   "new-york": 33,
+   "milan": 29,
+   "london": 10,
+   "los-angeles": 2
+  },
+  "fall-2007": {
+   "paris": 65,
+   "new-york": 53,
+   "milan": 34,
+   "london": 11,
+   "los-angeles": 1
+  },
+  "fall-2008": {
+   "paris": 66,
+   "new-york": 55,
+   "milan": 34,
+   "london": 14,
+   "los-angeles": 2,
+   "tokyo": 1
+  },
+  "fall-2009": {
+   "paris": 56,
+   "new-york": 54,
+   "milan": 20,
+   "london": 19,
+   "los-angeles": 2,
+   "sydney": 1,
+   "tokyo": 1
+  },
+  "fall-2010": {
+   "new-york": 58,
+   "paris": 56,
+   "milan": 23,
+   "london": 22,
+   "los-angeles": 2,
+   "tokyo": 1
+  },
+  "fall-2011": {
+   "paris": 86,
+   "new-york": 78,
+   "milan": 47,
+   "london": 28,
+   "los-angeles": 2,
+   "tokyo": 1
+  },
+  "fall-2012": {
+   "paris": 95,
+   "new-york": 84,
+   "milan": 49,
+   "london": 33,
+   "los-angeles": 2,
+   "florence": 1,
+   "tokyo": 1
+  },
+  "fall-2013": {
+   "paris": 110,
+   "new-york": 97,
+   "milan": 51,
+   "london": 44,
+   "los-angeles": 3,
+   "sydney": 2,
+   "copenhagen": 1,
+   "florence": 1
+  },
+  "fall-2014": {
+   "paris": 104,
+   "new-york": 99,
+   "milan": 56,
+   "london": 41,
+   "los-angeles": 2,
+   "madrid": 1,
+   "florence": 1,
+   "sydney": 1
+  },
+  "fall-2015": {
+   "paris": 117,
+   "new-york": 106,
+   "milan": 60,
+   "london": 44,
+   "los-angeles": 3,
+   "florence": 2,
+   "shanghai": 1,
+   "seoul": 1,
+   "madrid": 1,
+   "tokyo": 1,
+   "sydney": 1
+  },
+  "fall-2016": {
+   "paris": 116,
+   "new-york": 105,
+   "milan": 64,
+   "london": 43,
+   "los-angeles": 6,
+   "florence": 2,
+   "sydney": 2,
+   "shanghai": 1,
+   "seoul": 1,
+   "madrid": 1,
+   "tokyo": 1
+  },
+  "fall-2017": {
+   "paris": 114,
+   "new-york": 101,
+   "milan": 55,
+   "london": 39,
+   "los-angeles": 4,
+   "sydney": 2,
+   "shanghai": 1,
+   "seoul": 1,
+   "madrid": 1,
+   "florence": 1,
+   "tokyo": 1
+  },
+  "fall-2018": {
+   "paris": 115,
+   "new-york": 111,
+   "milan": 58,
+   "london": 41,
+   "los-angeles": 6,
+   "tokyo": 3,
+   "shanghai": 2,
+   "sydney": 2,
+   "madrid": 2,
+   "seoul": 1,
+   "florence": 1,
+   "copenhagen": 1
+  },
+  "fall-2019": {
+   "paris": 117,
+   "new-york": 102,
+   "milan": 54,
+   "london": 41,
+   "los-angeles": 4,
+   "shanghai": 3,
+   "sydney": 3,
+   "tokyo": 2,
+   "madrid": 2,
+   "seoul": 1,
+   "florence": 1,
+   "stockholm": 1,
+   "copenhagen": 1
+  },
+  "fall-2020": {
+   "paris": 105,
+   "new-york": 97,
+   "milan": 49,
+   "london": 40,
+   "los-angeles": 4,
+   "tokyo": 3,
+   "shanghai": 3,
+   "stockholm": 3,
+   "seoul": 1,
+   "florence": 1,
+   "madrid": 1,
+   "copenhagen": 1,
+   "sydney": 1
+  },
+  "fall-2021": {
+   "paris": 100,
+   "new-york": 64,
+   "milan": 43,
+   "london": 33,
+   "tokyo": 4,
+   "los-angeles": 3,
+   "stockholm": 3,
+   "shanghai": 2,
+   "sydney": 2,
+   "madrid": 2
+  },
+  "fall-2022": {
+   "paris": 93,
+   "new-york": 70,
+   "milan": 42,
+   "london": 33,
+   "tokyo": 3,
+   "sydney": 3,
+   "los-angeles": 3,
+   "stockholm": 2,
+   "shanghai": 1
+  },
+  "fall-2023": {
+   "paris": 88,
+   "new-york": 67,
+   "milan": 40,
+   "london": 29,
+   "tokyo": 3,
+   "stockholm": 3,
+   "los-angeles": 2,
+   "sydney": 2,
+   "shanghai": 1,
+   "florence": 1,
+   "madrid": 1
+  },
+  "fall-2024": {
+   "paris": 85,
+   "new-york": 64,
+   "milan": 36,
+   "london": 28,
+   "tokyo": 3,
+   "stockholm": 3,
+   "sydney": 2,
+   "copenhagen": 1,
+   "shanghai": 1,
+   "los-angeles": 1,
+   "florence": 1
+  },
+  "fall-2025": {
+   "new-york": 1,
+   "milan": 1
+  },
+  "pre-fall-2008": {
+   "paris": 10,
+   "new-york": 9,
+   "milan": 4,
+   "london": 1
+  },
+  "pre-fall-2009": {
+   "paris": 18,
+   "new-york": 16,
+   "milan": 8,
+   "london": 2
+  },
+  "pre-fall-2010": {
+   "new-york": 20,
+   "paris": 16,
+   "milan": 9,
+   "london": 3
+  },
+  "pre-fall-2011": {
+   "new-york": 22,
+   "paris": 20,
+   "milan": 17,
+   "london": 5,
+   "los-angeles": 2
+  },
+  "pre-fall-2012": {
+   "new-york": 28,
+   "paris": 27,
+   "milan": 18,
+   "london": 6,
+   "los-angeles": 2,
+   "florence": 1
+  },
+  "pre-fall-2013": {
+   "new-york": 35,
+   "paris": 32,
+   "milan": 16,
+   "london": 7,
+   "los-angeles": 2,
+   "florence": 1
+  },
+  "pre-fall-2014": {
+   "new-york": 43,
+   "paris": 31,
+   "milan": 20,
+   "london": 10,
+   "los-angeles": 3
+  },
+  "pre-fall-2015": {
+   "new-york": 44,
+   "paris": 36,
+   "milan": 23,
+   "london": 10,
+   "los-angeles": 2,
+   "florence": 1,
+   "sydney": 1
+  },
+  "pre-fall-2016": {
+   "new-york": 47,
+   "paris": 43,
+   "milan": 24,
+   "london": 11,
+   "los-angeles": 1,
+   "madrid": 1,
+   "florence": 1
+  },
+  "pre-fall-2017": {
+   "paris": 40,
+   "new-york": 39,
+   "milan": 21,
+   "london": 11,
+   "los-angeles": 2,
+   "madrid": 1,
+   "florence": 1
+  },
+  "pre-fall-2019": {
+   "new-york": 45,
+   "paris": 33,
+   "milan": 21,
+   "london": 11,
+   "los-angeles": 2,
+   "madrid": 1,
+   "florence": 1,
+   "sydney": 1
+  },
+  "pre-fall-2020": {
+   "paris": 4,
+   "new-york": 1,
+   "milan": 1
+  },
+  "pre-fall-2021": {
+   "new-york": 31,
+   "paris": 23,
+   "milan": 13,
+   "london": 6,
+   "sydney": 1,
+   "los-angeles": 1,
+   "copenhagen": 1
+  },
+  "pre-fall-2022": {
+   "new-york": 32,
+   "paris": 24,
+   "milan": 16,
+   "london": 8,
+   "copenhagen": 2,
+   "los-angeles": 2,
+   "tokyo": 1
+  },
+  "pre-fall-2023": {
+   "new-york": 30,
+   "paris": 25,
+   "milan": 15,
+   "london": 9,
+   "los-angeles": 2,
+   "copenhagen": 1,
+   "florence": 1
+  },
+  "pre-fall-2024": {
+   "new-york": 29,
+   "paris": 28,
+   "milan": 14,
+   "london": 10,
+   "copenhagen": 2,
+   "sydney": 1,
+   "los-angeles": 1,
+   "florence": 1
+  },
+  "pre-fall-2025": {
+   "new-york": 14,
+   "paris": 7,
+   "milan": 5,
+   "london": 5,
+   "copenhagen": 2
+  },
+  "resort-2007": {
+   "paris": 2,
+   "milan": 1,
+   "new-york": 1
+  },
+  "resort-2008": {
+   "paris": 17,
+   "new-york": 16,
+   "milan": 8
+  },
+  "resort-2009": {
+   "new-york": 29,
+   "paris": 19,
+   "milan": 9,
+   "london": 2,
+   "los-angeles": 1
+  },
+  "resort-2010": {
+   "new-york": 30,
+   "paris": 18,
+   "milan": 11,
+   "london": 7,
+   "los-angeles": 2
+  },
+  "resort-2011": {
+   "new-york": 37,
+   "paris": 23,
+   "milan": 13,
+   "london": 7,
+   "los-angeles": 2
+  },
+  "resort-2012": {
+   "new-york": 41,
+   "paris": 30,
+   "milan": 18,
+   "london": 9,
+   "los-angeles": 2
+  },
+  "resort-2013": {
+   "new-york": 43,
+   "paris": 33,
+   "milan": 20,
+   "london": 10,
+   "los-angeles": 2,
+   "florence": 1,
+   "sydney": 1
+  },
+  "resort-2014": {
+   "new-york": 55,
+   "paris": 38,
+   "milan": 19,
+   "london": 11,
+   "los-angeles": 2,
+   "sydney": 2,
+   "florence": 1
+  },
+  "resort-2015": {
+   "new-york": 57,
+   "paris": 38,
+   "milan": 21,
+   "london": 13,
+   "los-angeles": 2,
+   "sydney": 2,
+   "florence": 1
+  },
+  "resort-2016": {
+   "new-york": 61,
+   "paris": 40,
+   "milan": 22,
+   "london": 17,
+   "los-angeles": 2,
+   "sydney": 2,
+   "florence": 1
+  },
+  "resort-2017": {
+   "new-york": 58,
+   "paris": 43,
+   "milan": 20,
+   "london": 15,
+   "los-angeles": 3,
+   "sydney": 2,
+   "madrid": 1,
+   "florence": 1
+  },
+  "resort-2018": {
+   "sydney": 2
+  },
+  "resort-2019": {
+   "new-york": 56,
+   "paris": 34,
+   "milan": 23,
+   "london": 13,
+   "sydney": 3,
+   "los-angeles": 2,
+   "seoul": 1,
+   "madrid": 1,
+   "florence": 1
+  },
+  "resort-2020": {
+   "new-york": 55,
+   "paris": 32,
+   "milan": 20,
+   "london": 12,
+   "sydney": 3,
+   "florence": 1,
+   "copenhagen": 1,
+   "los-angeles": 1
+  },
+  "resort-2021": {
+   "paris": 3,
+   "milan": 1,
+   "london": 1
+  },
+  "resort-2022": {
+   "new-york": 37,
+   "paris": 28,
+   "milan": 14,
+   "london": 7,
+   "sydney": 3,
+   "los-angeles": 2,
+   "copenhagen": 1
+  },
+  "resort-2023": {
+   "new-york": 40,
+   "paris": 29,
+   "milan": 17,
+   "london": 8,
+   "copenhagen": 2,
+   "los-angeles": 2,
+   "sydney": 2,
+   "tokyo": 1
+  },
+  "resort-2024": {
+   "new-york": 40,
+   "paris": 27,
+   "milan": 16,
+   "london": 12,
+   "copenhagen": 2,
+   "los-angeles": 2,
+   "florence": 1,
+   "sydney": 1
+  },
+  "resort-2025": {
+   "new-york": 31,
+   "paris": 26,
+   "milan": 13,
+   "london": 9,
+   "sydney": 3,
+   "copenhagen": 2,
+   "los-angeles": 1,
+   "florence": 1
+  },
+  "spring-1988": {
+   "paris": 1
+  },
+  "spring-1991": {
+   "milan": 2,
+   "paris": 1
+  },
+  "spring-1992": {
+   "paris": 3,
+   "milan": 3
+  },
+  "spring-1993": {
+   "paris": 4,
+   "milan": 3,
+   "new-york": 1
+  },
+  "spring-1994": {
+   "paris": 3,
+   "milan": 3,
+   "new-york": 2,
+   "london": 1
+  },
+  "spring-1995": {
+   "paris": 5,
+   "milan": 2,
+   "new-york": 1
+  },
+  "spring-1996": {
+   "paris": 6,
+   "milan": 2,
+   "new-york": 1
+  },
+  "spring-1997": {
+   "paris": 7,
+   "milan": 3,
+   "new-york": 1
+  },
+  "spring-1998": {
+   "paris": 8,
+   "new-york": 4,
+   "milan": 1
+  },
+  "spring-1999": {
+   "paris": 11,
+   "milan": 5,
+   "new-york": 3
+  },
+  "spring-2000": {
+   "paris": 24,
+   "new-york": 21,
+   "milan": 16,
+   "london": 4,
+   "los-angeles": 1
+  },
+  "spring-2001": {
+   "paris": 28,
+   "new-york": 19,
+   "milan": 14,
+   "london": 7,
+   "los-angeles": 1
+  },
+  "spring-2002": {
+   "paris": 33,
+   "milan": 15,
+   "new-york": 14,
+   "london": 8,
+   "los-angeles": 1
+  },
+  "spring-2003": {
+   "paris": 33,
+   "new-york": 18,
+   "milan": 14,
+   "london": 7,
+   "los-angeles": 1
+  },
+  "spring-2004": {
+   "paris": 34,
+   "new-york": 17,
+   "milan": 14,
+   "london": 6,
+   "los-angeles": 1
+  },
+  "spring-2005": {
+   "paris": 45,
+   "new-york": 26,
+   "milan": 24,
+   "london": 9,
+   "los-angeles": 1
+  },
+  "spring-2006": {
+   "paris": 57,
+   "new-york": 33,
+   "milan": 27,
+   "london": 8,
+   "los-angeles": 2
+  },
+  "spring-2007": {
+   "paris": 63,
+   "new-york": 40,
+   "milan": 28,
+   "london": 11,
+   "los-angeles": 1,
+   "sydney": 1
+  },
+  "spring-2008": {
+   "paris": 65,
+   "new-york": 54,
+   "milan": 34,
+   "london": 11,
+   "los-angeles": 2,
+   "tokyo": 1
+  },
+  "spring-2009": {
+   "paris": 64,
+   "new-york": 49,
+   "milan": 36,
+   "london": 17,
+   "los-angeles": 2,
+   "sydney": 1,
+   "tokyo": 1
+  },
+  "spring-2010": {
+   "new-york": 53,
+   "paris": 53,
+   "milan": 23,
+   "london": 22,
+   "los-angeles": 2,
+   "sydney": 1,
+   "tokyo": 1
+  },
+  "spring-2011": {
+   "paris": 83,
+   "new-york": 72,
+   "milan": 43,
+   "london": 25,
+   "los-angeles": 2,
+   "tokyo": 1
+  },
+  "spring-2012": {
+   "paris": 91,
+   "new-york": 85,
+   "milan": 45,
+   "london": 30,
+   "los-angeles": 2,
+   "florence": 1,
+   "tokyo": 1
+  },
+  "spring-2013": {
+   "paris": 98,
+   "new-york": 94,
+   "milan": 49,
+   "london": 40,
+   "los-angeles": 2,
+   "florence": 1,
+   "tokyo": 1
+  },
+  "spring-2014": {
+   "paris": 109,
+   "new-york": 95,
+   "milan": 50,
+   "london": 43,
+   "los-angeles": 3,
+   "madrid": 1,
+   "florence": 1,
+   "sydney": 1
+  },
+  "spring-2015": {
+   "paris": 114,
+   "new-york": 104,
+   "milan": 58,
+   "london": 43,
+   "los-angeles": 2,
+   "florence": 2,
+   "shanghai": 1,
+   "madrid": 1,
+   "sydney": 1
+  },
+  "spring-2016": {
+   "paris": 117,
+   "new-york": 105,
+   "milan": 60,
+   "london": 43,
+   "los-angeles": 5,
+   "florence": 2,
+   "shanghai": 1,
+   "seoul": 1,
+   "madrid": 1,
+   "tokyo": 1,
+   "sydney": 1
+  },
+  "spring-2017": {
+   "paris": 117,
+   "new-york": 100,
+   "milan": 56,
+   "london": 41,
+   "los-angeles": 4,
+   "sydney": 2,
+   "shanghai": 1,
+   "seoul": 1,
+   "madrid": 1,
+   "florence": 1,
+   "tokyo": 1
+  },
+  "spring-2018": {
+   "paris": 117,
+   "new-york": 101,
+   "milan": 54,
+   "london": 43,
+   "los-angeles": 4,
+   "tokyo": 2,
+   "shanghai": 2,
+   "sydney": 2,
+   "madrid": 2,
+   "seoul": 1,
+   "florence": 1
+  },
+  "spring-2019": {
+   "paris": 118,
+   "new-york": 107,
+   "milan": 52,
+   "london": 46,
+   "los-angeles": 4,
+   "tokyo": 3,
+   "sydney": 3,
+   "shanghai": 2,
+   "seoul": 1,
+   "madrid": 1,
+   "florence": 1
+  },
+  "spring-2020": {
+   "paris": 116,
+   "new-york": 106,
+   "milan": 52,
+   "london": 41,
+   "los-angeles": 4,
+   "sydney": 3,
+   "stockholm": 3,
+   "tokyo": 2,
+   "shanghai": 2,
+   "seoul": 1,
+   "florence": 1,
+   "madrid": 1
+  },
+  "spring-2021": {
+   "paris": 91,
+   "new-york": 73,
+   "milan": 43,
+   "london": 33,
+   "tokyo": 4,
+   "los-angeles": 3,
+   "stockholm": 3,
+   "sydney": 2,
+   "shanghai": 1,
+   "madrid": 1,
+   "copenhagen": 1
+  },
+  "spring-2022": {
+   "paris": 94,
+   "new-york": 67,
+   "milan": 43,
+   "london": 34,
+   "los-angeles": 4,
+   "tokyo": 3,
+   "stockholm": 3,
+   "shanghai": 2,
+   "sydney": 2,
+   "madrid": 1
+  },
+  "spring-2023": {
+   "paris": 94,
+   "new-york": 65,
+   "milan": 42,
+   "london": 33,
+   "tokyo": 3,
+   "los-angeles": 3,
+   "stockholm": 3,
+   "shanghai": 1,
+   "florence": 1,
+   "sydney": 1
+  },
+  "spring-2024": {
+   "paris": 88,
+   "new-york": 65,
+   "milan": 40,
+   "london": 29,
+   "tokyo": 3,
+   "stockholm": 3,
+   "sydney": 2,
+   "los-angeles": 2,
+   "copenhagen": 1,
+   "shanghai": 1,
+   "florence": 1,
+   "madrid": 1
+  },
+  "spring-2025": {
+   "paris": 73,
+   "new-york": 54,
+   "milan": 39,
+   "london": 27,
+   "tokyo": 3,
+   "stockholm": 3,
+   "copenhagen": 2,
+   "sydney": 2,
+   "florence": 1,
+   "madrid": 1
+  }
+ },
+ "source": {
+  "show": 0,
+  "house": 13937,
+  "none": 46
+ }
+}

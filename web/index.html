@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stamped: The Runway Passport</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <a class="nameplate" href="#" data-go="1"><span class="np-main">Stamped</span><span class="sr-only">: </span><span class="np-sub">The Runway Passport</span></a>
+</header>
+<div class="bar">
+  <nav class="steps" aria-label="Progress">
+    <button data-go="1" class="step"><span>1</span>City</button>
+    <button data-go="2" class="step"><span>2</span>Theme</button>
+    <button data-go="3" class="step"><span>3</span>Looks</button>
+    <button data-go="4" class="step"><span>4</span>Wrapped</button>
+  </nav>
+  <button class="pass-btn" id="pass-btn" data-go="5" aria-label="Open my passport"><span class="pass-ico" aria-hidden="true"></span>Passport <b id="pass-count">0</b></button>
+</div>
+
+<main>
+  <!-- 1 · City (map) -->
+  <section class="screen" id="s1" aria-labelledby="s1-h">
+    <p class="dek">The atlas</p>
+    <h1 id="s1-h" class="display">Where to?</h1>
+    <p class="lede">Spin the globe and slide through the years to watch the fashion weeks grow and shrink. Pick a city to see what was on its runways.</p>
+
+    <div class="atlas">
+      <div class="map-wrap">
+        <div id="map" aria-label="Globe of fashion-week cities. Drag to spin, scroll to zoom. The list beside it has the same cities."></div>
+
+        <!-- Boarding pass: pops up next to the city pin you pick -->
+        <div class="pin-pop" id="ticket" role="dialog" aria-labelledby="ticket-city" tabindex="-1" hidden>
+          <button type="button" class="pop-x" id="pop-close" aria-label="Close">×</button>
+          <p class="ticket-k">Boarding pass</p>
+          <h2 class="ticket-city" id="ticket-city"></h2>
+          <p class="ticket-sub" id="ticket-sub"></p>
+          <form class="pop-vibe" id="vibe-form">
+            <label for="vibe" class="pop-q">What are you in the mood for?</label>
+            <p class="pop-help" id="vibe-help">Describe a look, a mood or an era, and we'll find the season in <span id="pop-city"></span> that fits.</p>
+            <input id="vibe" maxlength="300" placeholder="Soft, flowy dresses that feel romantic" autocomplete="off" aria-describedby="vibe-help">
+            <button type="submit" class="btn primary board-btn" id="vibe-go">Find looks</button>
+            <div id="vibe-out" class="vibe-out" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="yearbar">
+          <button class="play" id="play" aria-label="Play through the years"><span aria-hidden="true">▶</span></button>
+          <input type="range" id="year" aria-label="Year" step="1">
+          <output id="year-out" for="year"></output>
+        </div>
+      </div>
+      <aside class="board" aria-labelledby="board-h">
+        <h2 id="board-h" class="board-h"><span id="board-year"></span> shows</h2>
+        <p class="board-sub" id="board-sub"></p>
+        <ol class="board-list" id="board-list"></ol>
+        <p class="board-note" id="map-note"></p>
+      </aside>
+    </div>
+
+  </section>
+
+  <!-- 2 · Theme -->
+  <section class="screen" id="s2" hidden aria-labelledby="s2-h">
+    <p class="dek">Contents</p>
+    <h1 id="s2-h" class="display"></h1>
+    <p class="lede">Six stories this season, ranked by how many reviews used each theme’s words. A review can count toward more than one.</p>
+    <div class="themes" id="themes"></div>
+  </section>
+
+  <!-- 3 · Looks -->
+  <section class="screen" id="s3" hidden aria-labelledby="s3-h">
+    <p class="dek">The edit</p>
+    <h1 id="s3-h" class="display"></h1>
+    <div id="looks-body" aria-live="polite"></div>
+  </section>
+
+  <!-- Passport -->
+  <section class="screen" id="s5" hidden aria-labelledby="s5-h">
+    <h1 id="s5-h" class="sr-only">Passport</h1>
+    <!-- A passport book: closed on its cover, opens to two-page spreads that flip -->
+    <div class="book-stage">
+      <div class="book closed" id="pp-book"></div>
+    </div>
+    <div class="book-nav">
+      <button type="button" class="btn" id="pp-prev" aria-label="Previous pages"><span aria-hidden="true">‹</span> Back</button>
+      <span class="book-where" id="pp-where" aria-live="polite"></span>
+      <button type="button" class="btn" id="pp-next" aria-label="Next pages">Next <span aria-hidden="true">›</span></button>
+    </div>
+  </section>
+
+  <!-- 4 · Wrapped -->
+  <section class="screen" id="s4" hidden aria-labelledby="s4-h">
+    <p class="kicker" id="s4-kicker"></p>
+    <h1 id="s4-h" class="display headline"></h1>
+    <div id="wrapped-body" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="foot foot-source">Source: Vogue Runway</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="stamper-fx" id="stamper-fx" aria-hidden="true" hidden></div>
+<p class="sr-only" id="stamp-live" role="status" aria-live="polite"></p>
+<script src="vendor/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
